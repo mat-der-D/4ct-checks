@@ -134,6 +134,8 @@ $ANCILLARY_DIRECTORY = "../ancillary"
 git diff --no-index check-7.1/records .local/records/check-7.1
 ```
 
+部分実行をした検査では、`.local/records/check-<検査>/sample/` も差分に表示される。
+
 Rust や Cargo のバージョン、スレッド数は、実行環境や指定によって変わる。異なるコンパイラでビルドすれば、実行ファイルの SHA-256 が変わることがある。先行検査の `pass.json` が変われば、それを参照する SHA-256 も変わる。所要時間も環境によって異なる。
 
 ### 公開する記録を更新する

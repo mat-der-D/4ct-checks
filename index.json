@@ -28,8 +28,8 @@
       ],
       "directory": "check-7.1/",
       "executables": {
-        "target/release/check-7-1": "b4d9e55dc016667578f71e6bea51f219762b43a95a611eaf62988f0472f9ee04",
-        "target/release/run": "5815b6e93effcbbf5bb7b7953f3d56d372b7946a08c5d7ef59596f9f7ea097f5"
+        "target/release/check-7-1": "07ab1eba19e30bdcbcc9676cfeb44d60bb84f6d946e52ee2e71c8ef9fb8310aa",
+        "target/release/run": "2d71ff7bed00ef36c3bfd4e9b761dbac11b36bbd4a12183f681f007a189937b9"
       },
       "inputs": {
         "body": {
@@ -45,7 +45,7 @@
       },
       "receipt": {
         "path": "check-7.1/records/pass.json",
-        "sha256": "28af579654191bcd4294d15431cec34e576ea8980a7682a2edd8886f6fcae0b5"
+        "sha256": "508e2bf39bbe07685da8c67d5ea42be426009356834b9df070c2fc01421d367e"
       },
       "records": {
         "run.log": {
@@ -100,8 +100,8 @@
       ],
       "directory": "check-7.2/",
       "executables": {
-        "target/release/check-7-2": "4f413ca9dfe04d5113432b73f5566f76c8d6886a587a34c12558e74e1acf2294",
-        "target/release/run": "5815b6e93effcbbf5bb7b7953f3d56d372b7946a08c5d7ef59596f9f7ea097f5"
+        "target/release/check-7-2": "f268887685726a9572fee413a28e85566e46746d244cdc8452c820659919bfe5",
+        "target/release/run": "2d71ff7bed00ef36c3bfd4e9b761dbac11b36bbd4a12183f681f007a189937b9"
       },
       "inputs": {
         "body": {
@@ -116,7 +116,7 @@
       "outputs": {},
       "receipt": {
         "path": "check-7.2/records/pass.json",
-        "sha256": "c9f813d36377bf6b072783dd4e5494c6244c95dde64f6e72d59f59e8c70e7bc9"
+        "sha256": "72294e8a28689442d42fe68f48ed9dc64ca949e1ae830146ffca24b2406e7ef4"
       },
       "records": {
         "configuration-1-integer.jsonl": {
@@ -137,7 +137,7 @@
           "check": "7.1",
           "receipt": {
             "path": "check-7.1/records/pass.json",
-            "sha256": "28af579654191bcd4294d15431cec34e576ea8980a7682a2edd8886f6fcae0b5"
+            "sha256": "508e2bf39bbe07685da8c67d5ea42be426009356834b9df070c2fc01421d367e"
           }
         }
       ],
@@ -174,8 +174,8 @@
       ],
       "directory": "check-10.1/",
       "executables": {
-        "target/release/check-10-1": "17b955124ecb7f0b649a15684252c118911dd0916c6406a66225cb26344c6467",
-        "target/release/run": "5815b6e93effcbbf5bb7b7953f3d56d372b7946a08c5d7ef59596f9f7ea097f5"
+        "target/release/check-10-1": "5def06adc2fe27de0b516cca6cc295ed5951a8ffe748f8d9255f703345266894",
+        "target/release/run": "2d71ff7bed00ef36c3bfd4e9b761dbac11b36bbd4a12183f681f007a189937b9"
       },
       "inputs": {
         "fig-discharging-rule-01.svg": {
@@ -354,7 +354,7 @@
       "outputs": {},
       "receipt": {
         "path": "check-10.1/records/pass.json",
-        "sha256": "3cdde306b6dd4579f03a858864bb469e406ef48d981c828706d623cb7fd20ec8"
+        "sha256": "ec4691d7ed822576620f544fa3e65bd79da42e5e34640e3a00fd18f86a3c6632"
       },
       "records": {
         "run.log": {
@@ -395,8 +395,8 @@
       ],
       "directory": "check-10.2/",
       "executables": {
-        "target/release/check-10-2": "1b81e564f8124212c4dde8b81af3104b8738c9dd73c49be19d4ab05def7028d7",
-        "target/release/run": "5815b6e93effcbbf5bb7b7953f3d56d372b7946a08c5d7ef59596f9f7ea097f5"
+        "target/release/check-10-2": "b6a8c0b10ce184ff250f066d32b0e8cfb12e98c7e623140bdffbcee71619d6d2",
+        "target/release/run": "2d71ff7bed00ef36c3bfd4e9b761dbac11b36bbd4a12183f681f007a189937b9"
       },
       "inputs": {
         "body": {
@@ -415,7 +415,7 @@
       "outputs": {},
       "receipt": {
         "path": "check-10.2/records/pass.json",
-        "sha256": "459f84bb2baa6a398bc6a146e4837f42aa31bfbfa5c2da21760f061fe09e8af0"
+        "sha256": "2db688326578bd82f278dc8664e0a4f2c34934e19a8e7a43af06148c61dc7fc8"
       },
       "records": {
         "run.log": {
@@ -428,14 +428,14 @@
           "check": "10.1",
           "receipt": {
             "path": "check-10.1/records/pass.json",
-            "sha256": "3cdde306b6dd4579f03a858864bb469e406ef48d981c828706d623cb7fd20ec8"
+            "sha256": "ec4691d7ed822576620f544fa3e65bd79da42e5e34640e3a00fd18f86a3c6632"
           }
         },
         {
           "check": "7.1",
           "receipt": {
             "path": "check-7.1/records/pass.json",
-            "sha256": "28af579654191bcd4294d15431cec34e576ea8980a7682a2edd8886f6fcae0b5"
+            "sha256": "508e2bf39bbe07685da8c67d5ea42be426009356834b9df070c2fc01421d367e"
           }
         }
       ],
@@ -470,9 +470,9 @@
       ],
       "directory": "check-11.1/",
       "executables": {
-        "target/release/check-11-1": "611a58551ed856947c0b439b0687c07c6f95b21ea3b781e214b70a316d2a38a4",
-        "target/release/gen-columns": "004f2219f95b480a8c276bf5ca19d8bb6a66188f081f6788b5d684104c48a062",
-        "target/release/run": "5815b6e93effcbbf5bb7b7953f3d56d372b7946a08c5d7ef59596f9f7ea097f5"
+        "target/release/check-11-1": "0f56390b3408206c82570b492f6de112f19aa43fb59c897bdfc379646f4e28b3",
+        "target/release/gen-columns": "824f330cb21296b70b158d0cc0981404a83893cf07e5f44d7a47196a3e5b9ce4",
+        "target/release/run": "2d71ff7bed00ef36c3bfd4e9b761dbac11b36bbd4a12183f681f007a189937b9"
       },
       "inputs": {
         "rules": {
@@ -488,7 +488,7 @@
       },
       "receipt": {
         "path": "check-11.1/records/pass.json",
-        "sha256": "055620045ede8403079c45670ddeb5bddf2e6d80df1980c4852425d302fb40a4"
+        "sha256": "814e4aecda70ba0e5e7cc5835f04b05a626cfd157a101d7491e879ddd69ff35a"
       },
       "records": {
         "generate.log": {
@@ -505,7 +505,7 @@
           "check": "10.1",
           "receipt": {
             "path": "check-10.1/records/pass.json",
-            "sha256": "3cdde306b6dd4579f03a858864bb469e406ef48d981c828706d623cb7fd20ec8"
+            "sha256": "ec4691d7ed822576620f544fa3e65bd79da42e5e34640e3a00fd18f86a3c6632"
           }
         }
       ],
@@ -543,8 +543,8 @@
       ],
       "directory": "check-11.2/",
       "executables": {
-        "target/release/check-11-2": "5882ab53a19ed62392c161bfd8b068964b9801800f126d9caabefa7576354088",
-        "target/release/run": "5815b6e93effcbbf5bb7b7953f3d56d372b7946a08c5d7ef59596f9f7ea097f5"
+        "target/release/check-11-2": "57e79e09ad57824b61cc306d9f084ec4747f0ba2f661beecdb4d83e3230834e6",
+        "target/release/run": "2d71ff7bed00ef36c3bfd4e9b761dbac11b36bbd4a12183f681f007a189937b9"
       },
       "inputs": {
         "body": {
@@ -652,7 +652,7 @@
       },
       "receipt": {
         "path": "check-11.2/records/pass.json",
-        "sha256": "45be611dbf10bcab8542313e73393e54fbe7c52aa397204c5aae502cffe7554d"
+        "sha256": "ad03956f27e9d9fc361499fbaa5100292c56f770e01b892a9c18c78dd4be23b9"
       },
       "records": {
         "degree-10.log": {
@@ -693,14 +693,14 @@
           "check": "11.1",
           "receipt": {
             "path": "check-11.1/records/pass.json",
-            "sha256": "055620045ede8403079c45670ddeb5bddf2e6d80df1980c4852425d302fb40a4"
+            "sha256": "814e4aecda70ba0e5e7cc5835f04b05a626cfd157a101d7491e879ddd69ff35a"
           }
         },
         {
           "check": "7.1",
           "receipt": {
             "path": "check-7.1/records/pass.json",
-            "sha256": "28af579654191bcd4294d15431cec34e576ea8980a7682a2edd8886f6fcae0b5"
+            "sha256": "508e2bf39bbe07685da8c67d5ea42be426009356834b9df070c2fc01421d367e"
           }
         }
       ],

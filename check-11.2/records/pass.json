@@ -10,8 +10,8 @@
     "ANCILLARY_DIRECTORY"
   ],
   "executables": {
-    "target/release/check-11-2": "5882ab53a19ed62392c161bfd8b068964b9801800f126d9caabefa7576354088",
-    "target/release/run": "5815b6e93effcbbf5bb7b7953f3d56d372b7946a08c5d7ef59596f9f7ea097f5"
+    "target/release/check-11-2": "57e79e09ad57824b61cc306d9f084ec4747f0ba2f661beecdb4d83e3230834e6",
+    "target/release/run": "2d71ff7bed00ef36c3bfd4e9b761dbac11b36bbd4a12183f681f007a189937b9"
   },
   "inputs": {
     "body": "91c964c7be6b84268240cd6fa3777c197eaf841250141915ea908bd337be9781",
@@ -43,8 +43,8 @@
     "tree-9": "96acec03534feac561e699e031aea265c1cb28c475538f92f23d30cb4f45215b"
   },
   "prerequisites": {
-    "11.1": "055620045ede8403079c45670ddeb5bddf2e6d80df1980c4852425d302fb40a4",
-    "7.1": "28af579654191bcd4294d15431cec34e576ea8980a7682a2edd8886f6fcae0b5"
+    "11.1": "814e4aecda70ba0e5e7cc5835f04b05a626cfd157a101d7491e879ddd69ff35a",
+    "7.1": "508e2bf39bbe07685da8c67d5ea42be426009356834b9df070c2fc01421d367e"
   },
   "records": {
     "degree-10.log": "c0e11d525bd2927527460feb1a95693687252882e9b0e7a7fee85d12bd15f63f",
@@ -68,8 +68,11 @@
     "check-11.2/src/main.rs": "a2ff4c19690f12ffaf20d803721ffbc406de9f50bda3acda7730a2fb527c2094",
     "check-11.2/src/tree.rs": "af71d08f4c0251edfb8b575766032bdadbe291f4e24311b21490cf749ade0f6b",
     "run/Cargo.toml": "123b52ee07c9b176d904a72780365d85e0b7585f7b8c94dd7aef31c63f839ae6",
-    "run/src/bin/index.rs": "a7cf8b93327307b29e948e23d71844a8807426c9403976af6ca7fa5b462b2969",
-    "run/src/main.rs": "e0890f2e745635a3a3078925684fd88534e1420e78f3fdd20d3213215f18805c",
+    "run/src/bin/index.rs": "34ae18df14229eeadda6999338bc413f2d43540878f9e61cfb4699de0899b811",
+    "run/src/execute.rs": "8783c5fd92d2cc65a0b167573fa06d166aeeef1f5df34770fcf06647d11dbd58",
+    "run/src/lib.rs": "2ddae8cca0433ed4f1cbe215739a9a7982c50fe7a0c26e121b069db29735f602",
+    "run/src/main.rs": "50d8f1bf0e892940a5b92ed9f1f2aa15346e7dc2d3514f3738f4d63fcc496c77",
+    "run/src/options.rs": "753994c8743433717a5ae4f912b55ae289b7feaa3cf98403e251615f43a6a120",
     "shared/Cargo.toml": "d2a7d9a2fdb6dbb1b72aea50ffe51ba94770eac25bb62802bd656ad3edd8b5a6",
     "shared/src/evidence.rs": "12eafce7687877309cb6921900d87c0d0da6825e3998eb68b41bce6e1092ac14",
     "shared/src/json.rs": "7e705357b42988a456454e064682cce7f3ba82752ed3ae45ac3fa03eebb8e986",

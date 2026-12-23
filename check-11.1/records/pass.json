@@ -6,9 +6,9 @@
     "11.1"
   ],
   "executables": {
-    "target/release/check-11-1": "611a58551ed856947c0b439b0687c07c6f95b21ea3b781e214b70a316d2a38a4",
-    "target/release/gen-columns": "004f2219f95b480a8c276bf5ca19d8bb6a66188f081f6788b5d684104c48a062",
-    "target/release/run": "5815b6e93effcbbf5bb7b7953f3d56d372b7946a08c5d7ef59596f9f7ea097f5"
+    "target/release/check-11-1": "0f56390b3408206c82570b492f6de112f19aa43fb59c897bdfc379646f4e28b3",
+    "target/release/gen-columns": "824f330cb21296b70b158d0cc0981404a83893cf07e5f44d7a47196a3e5b9ce4",
+    "target/release/run": "2d71ff7bed00ef36c3bfd4e9b761dbac11b36bbd4a12183f681f007a189937b9"
   },
   "inputs": {
     "rules": "8a8982518fcde54f8202bf07d6fcabb132484feaf46a2915b06f8f44e82f8039"
@@ -17,7 +17,7 @@
     "columns": "5d98c86b227d54d7a88ec766b53da0bb77ee8eb64f54859dcf49b7c25a9adde9"
   },
   "prerequisites": {
-    "10.1": "3cdde306b6dd4579f03a858864bb469e406ef48d981c828706d623cb7fd20ec8"
+    "10.1": "ec4691d7ed822576620f544fa3e65bd79da42e5e34640e3a00fd18f86a3c6632"
   },
   "records": {
     "generate.log": "b8909502cc403c584b570048fea936f5cebe843bffdd911d81b24cb6813ec9fb",
@@ -34,8 +34,11 @@
     "check-11.1/src/main.rs": "6dd24674e310114998d9596fd4c986b8861a929b1f3cf090f484fc34369fac43",
     "check-11.1/src/table.rs": "757e7f24b9d6272b95590355ec623c6e6fa3b0912d96f0f07b0bb08d369a9066",
     "run/Cargo.toml": "123b52ee07c9b176d904a72780365d85e0b7585f7b8c94dd7aef31c63f839ae6",
-    "run/src/bin/index.rs": "a7cf8b93327307b29e948e23d71844a8807426c9403976af6ca7fa5b462b2969",
-    "run/src/main.rs": "e0890f2e745635a3a3078925684fd88534e1420e78f3fdd20d3213215f18805c",
+    "run/src/bin/index.rs": "34ae18df14229eeadda6999338bc413f2d43540878f9e61cfb4699de0899b811",
+    "run/src/execute.rs": "8783c5fd92d2cc65a0b167573fa06d166aeeef1f5df34770fcf06647d11dbd58",
+    "run/src/lib.rs": "2ddae8cca0433ed4f1cbe215739a9a7982c50fe7a0c26e121b069db29735f602",
+    "run/src/main.rs": "50d8f1bf0e892940a5b92ed9f1f2aa15346e7dc2d3514f3738f4d63fcc496c77",
+    "run/src/options.rs": "753994c8743433717a5ae4f912b55ae289b7feaa3cf98403e251615f43a6a120",
     "shared/Cargo.toml": "d2a7d9a2fdb6dbb1b72aea50ffe51ba94770eac25bb62802bd656ad3edd8b5a6",
     "shared/src/evidence.rs": "12eafce7687877309cb6921900d87c0d0da6825e3998eb68b41bce6e1092ac14",
     "shared/src/json.rs": "7e705357b42988a456454e064682cce7f3ba82752ed3ae45ac3fa03eebb8e986",
