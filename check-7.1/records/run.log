@@ -1,0 +1,3 @@
+$ target/release/run 7.1
+PASS 2822 records, all four structural stages
+Separate maxima: {"completed_vertices": 29, "ring_vertices": 16, "body_vertices": 14, "required_degree": 11}

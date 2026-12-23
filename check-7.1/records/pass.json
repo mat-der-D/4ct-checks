@@ -1,0 +1,44 @@
+{
+  "build": "cargo build --release --locked",
+  "check": "7.1",
+  "command": [
+    "target/release/run",
+    "7.1"
+  ],
+  "executables": {
+    "target/release/check-7-1": "b4d9e55dc016667578f71e6bea51f219762b43a95a611eaf62988f0472f9ee04",
+    "target/release/run": "5815b6e93effcbbf5bb7b7953f3d56d372b7946a08c5d7ef59596f9f7ea097f5"
+  },
+  "inputs": {
+    "body": "91c964c7be6b84268240cd6fa3777c197eaf841250141915ea908bd337be9781"
+  },
+  "outputs": {
+    "stage4": "8b943418ca87b9d1a69b6640ed7a08816b5706498e4b3696099af51b3d1fb549"
+  },
+  "prerequisites": {},
+  "records": {
+    "run.log": "900850066677efcdc810c1bb407c5dc9d3f94cced4b105ef3dd78996d6cb6c32",
+    "verdicts.jsonl": "84fcf12a63211df3f2969ebba52327dbe1962ee113f7094cf9f6d50baa972452"
+  },
+  "sources": {
+    "Cargo.lock": "63aaad0ed9430dba58cd8950bd8ff19f1e13d38c7f870c0897da557b8b637274",
+    "Cargo.toml": "99ccdb692eafcd89afa8ce799c129ad86b278edf0653a9d706fcad437736c2d5",
+    "check-7.1/Cargo.toml": "c25846433a4e9148a10c93955ea9d48b26398c43feb74e9978d0cfc1ea36e330",
+    "check-7.1/src/main.rs": "35126fdef9e99457aa9f1e37b32a8bb430610e2820534eff4b60fbe81ad6295f",
+    "check-7.1/src/stages.rs": "65487604dc3ec15c0f3cc1c04a6d59da973e9e6a06cef95d6021619f0dc4e91c",
+    "run/Cargo.toml": "123b52ee07c9b176d904a72780365d85e0b7585f7b8c94dd7aef31c63f839ae6",
+    "run/src/bin/index.rs": "a7cf8b93327307b29e948e23d71844a8807426c9403976af6ca7fa5b462b2969",
+    "run/src/main.rs": "e0890f2e745635a3a3078925684fd88534e1420e78f3fdd20d3213215f18805c",
+    "shared/Cargo.toml": "d2a7d9a2fdb6dbb1b72aea50ffe51ba94770eac25bb62802bd656ad3edd8b5a6",
+    "shared/src/evidence.rs": "12eafce7687877309cb6921900d87c0d0da6825e3998eb68b41bce6e1092ac14",
+    "shared/src/json.rs": "7e705357b42988a456454e064682cce7f3ba82752ed3ae45ac3fa03eebb8e986",
+    "shared/src/lib.rs": "99795a962adec7785b0a553726207a53b55db71fb58939b39c229a28f7dc8148",
+    "shared/src/plane.rs": "d4765c18b559c3882415583863dcb6a029d82dfa48e1895300aec7e78cf3526b",
+    "shared/src/rules.rs": "f3cdfc211e06a8d13f9ce94ede05541e2b5fc2c665362b51f5563a6648d4d000"
+  },
+  "status": "pass",
+  "toolchain": {
+    "cargo": "cargo 1.97.0 (c980f4866 2026-06-30)",
+    "rustc": "rustc 1.97.0 (2d8144b78 2026-07-07)"
+  }
+}

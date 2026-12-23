@@ -1,0 +1,51 @@
+{
+  "build": "cargo build --release --locked",
+  "check": "11.1",
+  "command": [
+    "target/release/run",
+    "11.1"
+  ],
+  "executables": {
+    "target/release/check-11-1": "611a58551ed856947c0b439b0687c07c6f95b21ea3b781e214b70a316d2a38a4",
+    "target/release/gen-columns": "004f2219f95b480a8c276bf5ca19d8bb6a66188f081f6788b5d684104c48a062",
+    "target/release/run": "5815b6e93effcbbf5bb7b7953f3d56d372b7946a08c5d7ef59596f9f7ea097f5"
+  },
+  "inputs": {
+    "rules": "8a8982518fcde54f8202bf07d6fcabb132484feaf46a2915b06f8f44e82f8039"
+  },
+  "outputs": {
+    "columns": "5d98c86b227d54d7a88ec766b53da0bb77ee8eb64f54859dcf49b7c25a9adde9"
+  },
+  "prerequisites": {
+    "10.1": "3cdde306b6dd4579f03a858864bb469e406ef48d981c828706d623cb7fd20ec8"
+  },
+  "records": {
+    "generate.log": "b8909502cc403c584b570048fea936f5cebe843bffdd911d81b24cb6813ec9fb",
+    "run.log": "4048c2a05bced1c9fbd18300cef99af1c1ed30e4191d11dd7058fa49e6aaff5e"
+  },
+  "sources": {
+    "Cargo.lock": "63aaad0ed9430dba58cd8950bd8ff19f1e13d38c7f870c0897da557b8b637274",
+    "Cargo.toml": "99ccdb692eafcd89afa8ce799c129ad86b278edf0653a9d706fcad437736c2d5",
+    "check-11.1/Cargo.toml": "c72e5573b97d074cb71f846ae92e3ada57e9c9abb4e5a1a89d9126315adfcd51",
+    "check-11.1/src/bin/gen_columns.rs": "dd6d475d89e9d6244b14d58d60c4fd1b7155c97782389ff6fe7b3ec71031c5a5",
+    "check-11.1/src/columns.rs": "2d9101740f82a8ad3132f865cb2c05795baec4d9b35061919c2fb731ca307b7e",
+    "check-11.1/src/generate.rs": "44f27621ccb51f78de1df5f64bb9d20fb6d04bfcae384c097203367a3cbb7ede",
+    "check-11.1/src/lib.rs": "fb8fb2d7812fb55114f5942db3971aa4e5c334866ef5de782eac6c78419bea3c",
+    "check-11.1/src/main.rs": "6dd24674e310114998d9596fd4c986b8861a929b1f3cf090f484fc34369fac43",
+    "check-11.1/src/table.rs": "757e7f24b9d6272b95590355ec623c6e6fa3b0912d96f0f07b0bb08d369a9066",
+    "run/Cargo.toml": "123b52ee07c9b176d904a72780365d85e0b7585f7b8c94dd7aef31c63f839ae6",
+    "run/src/bin/index.rs": "a7cf8b93327307b29e948e23d71844a8807426c9403976af6ca7fa5b462b2969",
+    "run/src/main.rs": "e0890f2e745635a3a3078925684fd88534e1420e78f3fdd20d3213215f18805c",
+    "shared/Cargo.toml": "d2a7d9a2fdb6dbb1b72aea50ffe51ba94770eac25bb62802bd656ad3edd8b5a6",
+    "shared/src/evidence.rs": "12eafce7687877309cb6921900d87c0d0da6825e3998eb68b41bce6e1092ac14",
+    "shared/src/json.rs": "7e705357b42988a456454e064682cce7f3ba82752ed3ae45ac3fa03eebb8e986",
+    "shared/src/lib.rs": "99795a962adec7785b0a553726207a53b55db71fb58939b39c229a28f7dc8148",
+    "shared/src/plane.rs": "d4765c18b559c3882415583863dcb6a029d82dfa48e1895300aec7e78cf3526b",
+    "shared/src/rules.rs": "f3cdfc211e06a8d13f9ce94ede05541e2b5fc2c665362b51f5563a6648d4d000"
+  },
+  "status": "pass",
+  "toolchain": {
+    "cargo": "cargo 1.97.0 (c980f4866 2026-06-30)",
+    "rustc": "rustc 1.97.0 (2d8144b78 2026-07-07)"
+  }
+}

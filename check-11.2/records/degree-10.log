@@ -1,0 +1,9 @@
+PASS d=10 outer_splits=28698 configuration=7215 charge=21484 own_trees=164592 own_splits=9013768 own_configuration=2276660 own_estimate=6901700 singleton_estimates=36894 depth=45 own_depth=27
+Items (1)–(4) passed for d=10.
+Book's census (表11.8), d=10: base-tree vertices 57,397, detail-tree vertices 18,229,022, base-tree charge leaves 21,484, detail-tree estimate leaves 6,938,594
+Of these, one-vertex detail trees (a lone estimate leaf), d=10: 36,894
+Configuration leaves of the base and detail trees, d=10: 2,283,875
+Book's bound 2·S_d·r_d·11·2 on interval endpoint comparisons, d=10: S_d = 6,938,594, r_d = 65, bound 19,844,378,840
+Certificate SHA-256: 69af13ed19c2c020efda83a9e700e77e4b265bc2b48acf882ccc050eac6b8a74
+Choice SHA-256: af545b730d8338cc5c075a2538ead54bad66e2f8efa98fbdcd1e007486b261b7
+Tree SHA-256: 9628f1eecabcef34c20fe3c1012b9c99d5184dd87a02f51e8707204a7b520ffa (.local/tree-10.bin, 72744088 bytes)

@@ -1,0 +1,761 @@
+{
+  "book": {
+    "edition": "2026年12月25日 第1版",
+    "subtitle": "高校数学から証明を最後まで理解する",
+    "title": "四色定理"
+  },
+  "checks": [
+    {
+      "book": {
+        "chapter": 7,
+        "chapter_12_goal": 1,
+        "proved": [
+          "命題7.45",
+          "命題7.46"
+        ],
+        "section": "7.10 有限の検査で得られる結論",
+        "term": "構造検査",
+        "used_by": [
+          "系7.47"
+        ]
+      },
+      "box": "計算機検査 7.1",
+      "build": "cargo build --release --locked",
+      "check": "7.1",
+      "command": [
+        "target/release/run",
+        "7.1"
+      ],
+      "directory": "check-7.1/",
+      "executables": {
+        "target/release/check-7-1": "b4d9e55dc016667578f71e6bea51f219762b43a95a611eaf62988f0472f9ee04",
+        "target/release/run": "5815b6e93effcbbf5bb7b7953f3d56d372b7946a08c5d7ef59596f9f7ea097f5"
+      },
+      "inputs": {
+        "body": {
+          "path": ".local/U_2822-body.json",
+          "sha256": "91c964c7be6b84268240cd6fa3777c197eaf841250141915ea908bd337be9781"
+        }
+      },
+      "outputs": {
+        "stage4": {
+          "path": ".local/stage4.jsonl",
+          "sha256": "8b943418ca87b9d1a69b6640ed7a08816b5706498e4b3696099af51b3d1fb549"
+        }
+      },
+      "receipt": {
+        "path": "check-7.1/records/pass.json",
+        "sha256": "28af579654191bcd4294d15431cec34e576ea8980a7682a2edd8886f6fcae0b5"
+      },
+      "records": {
+        "run.log": {
+          "path": "check-7.1/records/run.log",
+          "sha256": "900850066677efcdc810c1bb407c5dc9d3f94cced4b105ef3dd78996d6cb6c32"
+        },
+        "verdicts.jsonl": {
+          "path": "check-7.1/records/verdicts.jsonl",
+          "sha256": "84fcf12a63211df3f2969ebba52327dbe1962ee113f7094cf9f6d50baa972452"
+        }
+      },
+      "relies_on": [],
+      "status": "pass",
+      "tally": {
+        "maxima": {
+          "body_vertices": 14,
+          "completed_vertices": 29,
+          "required_degree": 11,
+          "ring_vertices": 16
+        },
+        "record": "check-7.1/records/run.log"
+      },
+      "toolchain": {
+        "cargo": "cargo 1.97.0 (c980f4866 2026-06-30)",
+        "rustc": "rustc 1.97.0 (2d8144b78 2026-07-07)"
+      }
+    },
+    {
+      "book": {
+        "chapter": 7,
+        "chapter_12_goal": 1,
+        "proved": [
+          "定理7.30",
+          "命題7.32",
+          "系A.18",
+          "命題A.12"
+        ],
+        "section": "7.10 有限の検査で得られる結論",
+        "term": "可約性検査",
+        "used_by": [
+          "系7.47"
+        ]
+      },
+      "box": "計算機検査 7.2",
+      "build": "cargo build --release --locked",
+      "check": "7.2",
+      "command": [
+        "target/release/run",
+        "7.2",
+        "--threads",
+        "16"
+      ],
+      "directory": "check-7.2/",
+      "executables": {
+        "target/release/check-7-2": "4f413ca9dfe04d5113432b73f5566f76c8d6886a587a34c12558e74e1acf2294",
+        "target/release/run": "5815b6e93effcbbf5bb7b7953f3d56d372b7946a08c5d7ef59596f9f7ea097f5"
+      },
+      "inputs": {
+        "body": {
+          "path": ".local/U_2822-body.json",
+          "sha256": "91c964c7be6b84268240cd6fa3777c197eaf841250141915ea908bd337be9781"
+        },
+        "stage4": {
+          "path": ".local/stage4.jsonl",
+          "sha256": "8b943418ca87b9d1a69b6640ed7a08816b5706498e4b3696099af51b3d1fb549"
+        }
+      },
+      "outputs": {},
+      "receipt": {
+        "path": "check-7.2/records/pass.json",
+        "sha256": "c9f813d36377bf6b072783dd4e5494c6244c95dde64f6e72d59f59e8c70e7bc9"
+      },
+      "records": {
+        "configuration-1-integer.jsonl": {
+          "path": "check-7.2/records/configuration-1-integer.jsonl",
+          "sha256": "6899d3b75a9a78d1350ff727f7e20b3950d8163c15ef8506b72041cab9a64f9f"
+        },
+        "integer.jsonl": {
+          "path": "check-7.2/records/integer.jsonl",
+          "sha256": "573edca955236fbbcacb8beafcf2360cda0afbc5ea56b124b1dea45a2f138cf4"
+        },
+        "run.log": {
+          "path": "check-7.2/records/run.log",
+          "sha256": "f3ff9352ca58aaad715496b0950e7e11137477e93ef417659024377551a552ba"
+        }
+      },
+      "relies_on": [
+        {
+          "check": "7.1",
+          "receipt": {
+            "path": "check-7.1/records/pass.json",
+            "sha256": "28af579654191bcd4294d15431cec34e576ea8980a7682a2edd8886f6fcae0b5"
+          }
+        }
+      ],
+      "status": "pass",
+      "toolchain": {
+        "cargo": "cargo 1.97.0 (c980f4866 2026-06-30)",
+        "rustc": "rustc 1.97.0 (2d8144b78 2026-07-07)"
+      }
+    },
+    {
+      "book": {
+        "chapter": 10,
+        "chapter_12_goal": 2,
+        "proved": [
+          "命題10.37"
+        ],
+        "section": "10.6 類型の木による個数の上限",
+        "term": null,
+        "used_by": [
+          "補題10.1",
+          "定理10.2",
+          "命題10.42",
+          "命題11.35",
+          "定理11.37",
+          "系11.38"
+        ]
+      },
+      "box": "計算機検査 10.1",
+      "build": "cargo build --release --locked",
+      "check": "10.1",
+      "command": [
+        "target/release/run",
+        "10.1"
+      ],
+      "directory": "check-10.1/",
+      "executables": {
+        "target/release/check-10-1": "17b955124ecb7f0b649a15684252c118911dd0916c6406a66225cb26344c6467",
+        "target/release/run": "5815b6e93effcbbf5bb7b7953f3d56d372b7946a08c5d7ef59596f9f7ea097f5"
+      },
+      "inputs": {
+        "fig-discharging-rule-01.svg": {
+          "path": "check-10.1/figures/fig-discharging-rule-01.svg",
+          "sha256": "6bade0dc0c26cfb0e7baa1e3e6b1dc838112997fd7f1f1f6e8f297cf94cf84fe"
+        },
+        "fig-discharging-rule-02.svg": {
+          "path": "check-10.1/figures/fig-discharging-rule-02.svg",
+          "sha256": "e0e81e81a7192992942608a9a1b663233f1c6142c4f2b28a7aa104703b0646ac"
+        },
+        "fig-discharging-rule-03.svg": {
+          "path": "check-10.1/figures/fig-discharging-rule-03.svg",
+          "sha256": "8de96a4898a53da80c42df51821bfecc13c5dac956859d56fb43579800a4a8f3"
+        },
+        "fig-discharging-rule-04.svg": {
+          "path": "check-10.1/figures/fig-discharging-rule-04.svg",
+          "sha256": "7d19f08808143821ab60c935ad60fc918b52f780c83fece074a6ac154f8cad9d"
+        },
+        "fig-discharging-rule-05.svg": {
+          "path": "check-10.1/figures/fig-discharging-rule-05.svg",
+          "sha256": "6ca80102e7b4b262b2eed5d5010545112daa9917466f21f3ebaccca5edf86c6c"
+        },
+        "fig-discharging-rule-06.svg": {
+          "path": "check-10.1/figures/fig-discharging-rule-06.svg",
+          "sha256": "4247bf6b576e73c5a3cd1ab78539c5b2661ae3656c606ad5a601bdd9159264b0"
+        },
+        "fig-discharging-rule-07.svg": {
+          "path": "check-10.1/figures/fig-discharging-rule-07.svg",
+          "sha256": "77c8e9772042e3c0b184aa8c732ca9c91f19b44a8908e62f9fab7db1646294ca"
+        },
+        "fig-discharging-rule-08.svg": {
+          "path": "check-10.1/figures/fig-discharging-rule-08.svg",
+          "sha256": "035f88ce689a73874d04711db72cb2a47dab6088023dc02e0adbf7af12114955"
+        },
+        "fig-discharging-rule-09.svg": {
+          "path": "check-10.1/figures/fig-discharging-rule-09.svg",
+          "sha256": "e0157252d9ac9c0b12207191b72abb5c68f894d02f244c75ba5136858003b60a"
+        },
+        "fig-discharging-rule-10.svg": {
+          "path": "check-10.1/figures/fig-discharging-rule-10.svg",
+          "sha256": "b06f5bdd2ef32371713b18266fdc2d0561eaa1dae33e84a49890ee8a6cef2b0b"
+        },
+        "fig-discharging-rule-11.svg": {
+          "path": "check-10.1/figures/fig-discharging-rule-11.svg",
+          "sha256": "86cac70ab3ce6311636d45f4e7eb3ad34996ed11fa38c660f6cebe03d4d9d843"
+        },
+        "fig-discharging-rule-12.svg": {
+          "path": "check-10.1/figures/fig-discharging-rule-12.svg",
+          "sha256": "96e4a2b485d3f537abdb56561657065a99d101b369222cf6aa176fde0ab01246"
+        },
+        "fig-discharging-rule-13.svg": {
+          "path": "check-10.1/figures/fig-discharging-rule-13.svg",
+          "sha256": "4617655ebad6983b5f7b9b30f539576abde7332c2a3af97b030a7a31c6144254"
+        },
+        "fig-discharging-rule-14.svg": {
+          "path": "check-10.1/figures/fig-discharging-rule-14.svg",
+          "sha256": "5e1f3ad40ed21def411d892557115f9daadd6a2e545097a64869eff4aeb7d800"
+        },
+        "fig-discharging-rule-15.svg": {
+          "path": "check-10.1/figures/fig-discharging-rule-15.svg",
+          "sha256": "4ae3d2823e487e54ec7c5d5830aea65e69d6d99c28f515c04e051dc450bc4449"
+        },
+        "fig-discharging-rule-16.svg": {
+          "path": "check-10.1/figures/fig-discharging-rule-16.svg",
+          "sha256": "594af16facb05f0456f720a3eaef853a5e150a7cf51db6a12195e34e75341c31"
+        },
+        "fig-discharging-rule-17.svg": {
+          "path": "check-10.1/figures/fig-discharging-rule-17.svg",
+          "sha256": "3ad1fad06abbc6ff30dda8888d80493b1d06925641234785636d5701d5c094d1"
+        },
+        "fig-discharging-rule-18.svg": {
+          "path": "check-10.1/figures/fig-discharging-rule-18.svg",
+          "sha256": "d9d8c28ed77b77a7f32eeff6a82ddcf9f1c74742b38ae06b078ec2f5be042455"
+        },
+        "fig-discharging-rule-19.svg": {
+          "path": "check-10.1/figures/fig-discharging-rule-19.svg",
+          "sha256": "5add51ec4b620587ab683683772978aec46f17e766d4e41c18ac9a73392012e9"
+        },
+        "fig-discharging-rule-20.svg": {
+          "path": "check-10.1/figures/fig-discharging-rule-20.svg",
+          "sha256": "d6a0f0b5c0e7d02a59a990e0a20d7b0211f65238a07ec4043beb39e2307259c0"
+        },
+        "fig-discharging-rule-21.svg": {
+          "path": "check-10.1/figures/fig-discharging-rule-21.svg",
+          "sha256": "b8ab3c0573d4115ed8781211ccd62384203550f3797d9e1872fb27a6f6c8169d"
+        },
+        "fig-discharging-rule-22.svg": {
+          "path": "check-10.1/figures/fig-discharging-rule-22.svg",
+          "sha256": "4d8848859b113c9898357a04946a6a635b93d57d0a5521140501cea881599882"
+        },
+        "fig-discharging-rule-23.svg": {
+          "path": "check-10.1/figures/fig-discharging-rule-23.svg",
+          "sha256": "34cf8be471054edd0cbb27f546c76cbc4a4b9d11e49ef268ae29dcb5e51b1dcd"
+        },
+        "fig-discharging-rule-24.svg": {
+          "path": "check-10.1/figures/fig-discharging-rule-24.svg",
+          "sha256": "b2d432a67c63143721e6ae3da1a39c754fbc90d9b701975d4045538a1f8f52ba"
+        },
+        "fig-discharging-rule-25.svg": {
+          "path": "check-10.1/figures/fig-discharging-rule-25.svg",
+          "sha256": "a3a08578f216b0968f1208e8ec68549c46bc6f4e28e2f251a877d6edee0c9136"
+        },
+        "fig-discharging-rule-26.svg": {
+          "path": "check-10.1/figures/fig-discharging-rule-26.svg",
+          "sha256": "2b9f6045d2058a69087110f6345425368364820d3fd34cb06dc71c97da629b57"
+        },
+        "fig-discharging-rule-27.svg": {
+          "path": "check-10.1/figures/fig-discharging-rule-27.svg",
+          "sha256": "b7c56de9231140d80cc0960f495c1e7cc6dda64c55417e1545e859d36adca3e8"
+        },
+        "fig-discharging-rule-28.svg": {
+          "path": "check-10.1/figures/fig-discharging-rule-28.svg",
+          "sha256": "871ea91904fdabab0b714d8ee41c34ecf750b3772bd103ac2b80646b502c9925"
+        },
+        "fig-discharging-rule-29.svg": {
+          "path": "check-10.1/figures/fig-discharging-rule-29.svg",
+          "sha256": "7ce2d20dd7c201fab85ed6ac09e5ba03749ced27ec7bfbf511adf3a72e3f39aa"
+        },
+        "fig-discharging-rule-30.svg": {
+          "path": "check-10.1/figures/fig-discharging-rule-30.svg",
+          "sha256": "a8179b86d7a55c9bf95e7200e456770c34a10c74ce47fe98bc60072799fcdc24"
+        },
+        "fig-discharging-rule-31.svg": {
+          "path": "check-10.1/figures/fig-discharging-rule-31.svg",
+          "sha256": "fa0fd64453b489dcfc3e2ef16b196d0ad0027e629ae7b0fdb96f471cb55445fc"
+        },
+        "fig-discharging-rule-32.svg": {
+          "path": "check-10.1/figures/fig-discharging-rule-32.svg",
+          "sha256": "91ac6eca607af10ad5fb783f7a67d86c3da37436e69aa4b753770ab064a119c4"
+        },
+        "fig-discharging-rule-33.svg": {
+          "path": "check-10.1/figures/fig-discharging-rule-33.svg",
+          "sha256": "67a9666ec6ad480df8c06fe06fe1e252ca402dd9f2b238344ddd6dff80a791de"
+        },
+        "fig-discharging-rule-34.svg": {
+          "path": "check-10.1/figures/fig-discharging-rule-34.svg",
+          "sha256": "995875f2148d22af99cef9ae10ee67ca4bf9aa31188f6361c260a00a10258c2d"
+        },
+        "fig-discharging-rule-35.svg": {
+          "path": "check-10.1/figures/fig-discharging-rule-35.svg",
+          "sha256": "3e8b96f6a60496f25d011bbbd7e132d6a91656933524b710b624a9167a7aeebd"
+        },
+        "fig-discharging-rule-36.svg": {
+          "path": "check-10.1/figures/fig-discharging-rule-36.svg",
+          "sha256": "37128e907d98e2e2d36ee14662575d194145dc18912538355fb3e5a99abeb9c6"
+        },
+        "fig-discharging-rule-37.svg": {
+          "path": "check-10.1/figures/fig-discharging-rule-37.svg",
+          "sha256": "fde0a803b166a28ac744e639474c412ce712b2543d0904b9b97566722f7fbdef"
+        },
+        "fig-discharging-rule-38.svg": {
+          "path": "check-10.1/figures/fig-discharging-rule-38.svg",
+          "sha256": "78adb8e660e845726dfcd62c3d1147dd3f6ea6601917c588ace25a241a1cb627"
+        },
+        "fig-discharging-rule-39.svg": {
+          "path": "check-10.1/figures/fig-discharging-rule-39.svg",
+          "sha256": "04172625f45002c0545b3b9ac587dd55d7fea741d8de04fd89c39abccbc2b605"
+        },
+        "fig-discharging-rule-40.svg": {
+          "path": "check-10.1/figures/fig-discharging-rule-40.svg",
+          "sha256": "b8dad666794c7c82890095b8978eb21fb21811d48f312ce4a96c3a0d139d3b8b"
+        },
+        "fig-discharging-rule-41.svg": {
+          "path": "check-10.1/figures/fig-discharging-rule-41.svg",
+          "sha256": "e7331d552bb2d491b958d1a4cc0c188fdb0d3e333eaf4322fea7fbb15c661dd6"
+        },
+        "fig-discharging-rule-42.svg": {
+          "path": "check-10.1/figures/fig-discharging-rule-42.svg",
+          "sha256": "b3194d582f984c367d1750daf0c64f5207b403c58f6975bae023d3ceae3bc582"
+        },
+        "rules": {
+          "path": ".local/l42_rules_ch10.json",
+          "sha256": "8a8982518fcde54f8202bf07d6fcabb132484feaf46a2915b06f8f44e82f8039"
+        }
+      },
+      "outputs": {},
+      "receipt": {
+        "path": "check-10.1/records/pass.json",
+        "sha256": "3cdde306b6dd4579f03a858864bb469e406ef48d981c828706d623cb7fd20ec8"
+      },
+      "records": {
+        "run.log": {
+          "path": "check-10.1/records/run.log",
+          "sha256": "6d10dc6758cadd186baa3edf0b2e1a8b23c4707ee358517e87cac16985179719"
+        }
+      },
+      "relies_on": [],
+      "status": "pass",
+      "toolchain": {
+        "cargo": "cargo 1.97.0 (c980f4866 2026-06-30)",
+        "rustc": "rustc 1.97.0 (2d8144b78 2026-07-07)"
+      }
+    },
+    {
+      "book": {
+        "chapter": 10,
+        "chapter_12_goal": 2,
+        "proved": [
+          "命題10.41",
+          "命題10.42"
+        ],
+        "section": "10.6 類型の木による個数の上限",
+        "term": null,
+        "used_by": [
+          "補題10.1",
+          "定理10.2",
+          "命題10.42",
+          "系11.38"
+        ]
+      },
+      "box": "計算機検査 10.2",
+      "build": "cargo build --release --locked",
+      "check": "10.2",
+      "command": [
+        "target/release/run",
+        "10.2"
+      ],
+      "directory": "check-10.2/",
+      "executables": {
+        "target/release/check-10-2": "1b81e564f8124212c4dde8b81af3104b8738c9dd73c49be19d4ab05def7028d7",
+        "target/release/run": "5815b6e93effcbbf5bb7b7953f3d56d372b7946a08c5d7ef59596f9f7ea097f5"
+      },
+      "inputs": {
+        "body": {
+          "path": ".local/U_2822-body.json",
+          "sha256": "91c964c7be6b84268240cd6fa3777c197eaf841250141915ea908bd337be9781"
+        },
+        "choices": {
+          "path": "check-10.2/data/choices.json",
+          "sha256": "b5fd8f020e7a72be38236d9f81cc7370df720e7dae0b636a97888827743e5df5"
+        },
+        "rules": {
+          "path": ".local/l42_rules_ch10.json",
+          "sha256": "8a8982518fcde54f8202bf07d6fcabb132484feaf46a2915b06f8f44e82f8039"
+        }
+      },
+      "outputs": {},
+      "receipt": {
+        "path": "check-10.2/records/pass.json",
+        "sha256": "459f84bb2baa6a398bc6a146e4837f42aa31bfbfa5c2da21760f061fe09e8af0"
+      },
+      "records": {
+        "run.log": {
+          "path": "check-10.2/records/run.log",
+          "sha256": "a2a2c22d0d6bb43d62512ffc65aff4a49440e2badf420fde64d882a99816aa83"
+        }
+      },
+      "relies_on": [
+        {
+          "check": "10.1",
+          "receipt": {
+            "path": "check-10.1/records/pass.json",
+            "sha256": "3cdde306b6dd4579f03a858864bb469e406ef48d981c828706d623cb7fd20ec8"
+          }
+        },
+        {
+          "check": "7.1",
+          "receipt": {
+            "path": "check-7.1/records/pass.json",
+            "sha256": "28af579654191bcd4294d15431cec34e576ea8980a7682a2edd8886f6fcae0b5"
+          }
+        }
+      ],
+      "status": "pass",
+      "toolchain": {
+        "cargo": "cargo 1.97.0 (c980f4866 2026-06-30)",
+        "rustc": "rustc 1.97.0 (2d8144b78 2026-07-07)"
+      }
+    },
+    {
+      "book": {
+        "chapter": 11,
+        "chapter_12_goal": 2,
+        "proved": [
+          "命題11.34",
+          "命題11.35"
+        ],
+        "section": "11.5 区間付き規則の表の作り方と検査",
+        "term": null,
+        "used_by": [
+          "命題11.35",
+          "定理11.37",
+          "系11.38"
+        ]
+      },
+      "box": "計算機検査 11.1",
+      "build": "cargo build --release --locked",
+      "check": "11.1",
+      "command": [
+        "target/release/run",
+        "11.1"
+      ],
+      "directory": "check-11.1/",
+      "executables": {
+        "target/release/check-11-1": "611a58551ed856947c0b439b0687c07c6f95b21ea3b781e214b70a316d2a38a4",
+        "target/release/gen-columns": "004f2219f95b480a8c276bf5ca19d8bb6a66188f081f6788b5d684104c48a062",
+        "target/release/run": "5815b6e93effcbbf5bb7b7953f3d56d372b7946a08c5d7ef59596f9f7ea097f5"
+      },
+      "inputs": {
+        "rules": {
+          "path": ".local/l42_rules_ch10.json",
+          "sha256": "8a8982518fcde54f8202bf07d6fcabb132484feaf46a2915b06f8f44e82f8039"
+        }
+      },
+      "outputs": {
+        "columns": {
+          "path": ".local/columns.json",
+          "sha256": "5d98c86b227d54d7a88ec766b53da0bb77ee8eb64f54859dcf49b7c25a9adde9"
+        }
+      },
+      "receipt": {
+        "path": "check-11.1/records/pass.json",
+        "sha256": "055620045ede8403079c45670ddeb5bddf2e6d80df1980c4852425d302fb40a4"
+      },
+      "records": {
+        "generate.log": {
+          "path": "check-11.1/records/generate.log",
+          "sha256": "b8909502cc403c584b570048fea936f5cebe843bffdd911d81b24cb6813ec9fb"
+        },
+        "run.log": {
+          "path": "check-11.1/records/run.log",
+          "sha256": "4048c2a05bced1c9fbd18300cef99af1c1ed30e4191d11dd7058fa49e6aaff5e"
+        }
+      },
+      "relies_on": [
+        {
+          "check": "10.1",
+          "receipt": {
+            "path": "check-10.1/records/pass.json",
+            "sha256": "3cdde306b6dd4579f03a858864bb469e406ef48d981c828706d623cb7fd20ec8"
+          }
+        }
+      ],
+      "status": "pass",
+      "toolchain": {
+        "cargo": "cargo 1.97.0 (c980f4866 2026-06-30)",
+        "rustc": "rustc 1.97.0 (2d8144b78 2026-07-07)"
+      }
+    },
+    {
+      "book": {
+        "chapter": 11,
+        "chapter_12_goal": 2,
+        "proved": [
+          "命題11.36",
+          "定理11.37"
+        ],
+        "section": "11.6 木の照合と電荷0以下の証明",
+        "term": null,
+        "used_by": [
+          "定理11.37",
+          "系11.38"
+        ]
+      },
+      "box": "計算機検査 11.2",
+      "build": "cargo build --release --locked",
+      "check": "11.2",
+      "command": [
+        "target/release/run",
+        "11.2",
+        "--threads",
+        "16",
+        "--ancillary",
+        "ANCILLARY_DIRECTORY"
+      ],
+      "directory": "check-11.2/",
+      "executables": {
+        "target/release/check-11-2": "5882ab53a19ed62392c161bfd8b068964b9801800f126d9caabefa7576354088",
+        "target/release/run": "5815b6e93effcbbf5bb7b7953f3d56d372b7946a08c5d7ef59596f9f7ea097f5"
+      },
+      "inputs": {
+        "body": {
+          "path": ".local/U_2822-body.json",
+          "sha256": "91c964c7be6b84268240cd6fa3777c197eaf841250141915ea908bd337be9781"
+        },
+        "choices-10": {
+          "path": "check-11.2/choices/degree-10.jsonl.gz",
+          "sha256": "af545b730d8338cc5c075a2538ead54bad66e2f8efa98fbdcd1e007486b261b7"
+        },
+        "choices-11": {
+          "path": "check-11.2/choices/degree-11.jsonl.gz",
+          "sha256": "51f2c06324b19a07f2b6ae6dc919cefbddab951887e362f2378ea8502a5a182e"
+        },
+        "choices-5": {
+          "path": "check-11.2/choices/degree-5.jsonl.gz",
+          "sha256": "11d170f921fde668d5afbd2be6bceb2adcf2c8c27e1cff7c8f92b7f2c5e8b7cc"
+        },
+        "choices-6": {
+          "path": "check-11.2/choices/degree-6.jsonl.gz",
+          "sha256": "31b6cc645da062ce722a0a308fc4466fa5d3e1263b521cea3f1fe3f71841f6f2"
+        },
+        "choices-7": {
+          "path": "check-11.2/choices/degree-7.jsonl.gz",
+          "sha256": "e920cdb7a601352ff5533cd04edf2a612e4e62d0c4f012855a55f4a30df570ac"
+        },
+        "choices-8": {
+          "path": "check-11.2/choices/degree-8.jsonl.gz",
+          "sha256": "1f047cd74c652b5dca856ffcc7c918f4c647f61f1c7f7c7c67d85bd2db03324e"
+        },
+        "choices-9": {
+          "path": "check-11.2/choices/degree-9.jsonl.gz",
+          "sha256": "ade67738c00e71265763cb86a9fa1c15260263164f51f402032f16aad91b159a"
+        },
+        "columns": {
+          "path": ".local/columns.json",
+          "sha256": "5d98c86b227d54d7a88ec766b53da0bb77ee8eb64f54859dcf49b7c25a9adde9"
+        },
+        "p10_2822": {
+          "path": "ANCILLARY_DIRECTORY/p10_2822",
+          "sha256": "69af13ed19c2c020efda83a9e700e77e4b265bc2b48acf882ccc050eac6b8a74"
+        },
+        "p11_2822": {
+          "path": "ANCILLARY_DIRECTORY/p11_2822",
+          "sha256": "c28cce78fc983657900d424aa98e86ddff509a90430bb927631b466952f4748f"
+        },
+        "p5_2822": {
+          "path": "ANCILLARY_DIRECTORY/p5_2822",
+          "sha256": "8479ae793a83d7f143e8f1be7c9a0077399fa26a7af0562ef5f6262cea2b67a7"
+        },
+        "p6_2822": {
+          "path": "ANCILLARY_DIRECTORY/p6_2822",
+          "sha256": "efc7648c3bddbc2cca0af86079cfbc7b67f1cf845929fe3ff893f754602d99f1"
+        },
+        "p7_2822": {
+          "path": "ANCILLARY_DIRECTORY/p7_2822",
+          "sha256": "70d13ebcd987570b2f8bee7542a2879eba7def6c7619915d30b5251ad01cbd72"
+        },
+        "p8_2822": {
+          "path": "ANCILLARY_DIRECTORY/p8_2822",
+          "sha256": "287d704938001493e6386cdcf701fed78f64fe5f13b16931dfd43d2bae7b6625"
+        },
+        "p9_2822": {
+          "path": "ANCILLARY_DIRECTORY/p9_2822",
+          "sha256": "f770cad6e561f162e9bb03d00fdde938d6fb8ab60add1f718d29077781bd7899"
+        },
+        "rules": {
+          "path": ".local/l42_rules_ch10.json",
+          "sha256": "8a8982518fcde54f8202bf07d6fcabb132484feaf46a2915b06f8f44e82f8039"
+        },
+        "stage4": {
+          "path": ".local/stage4.jsonl",
+          "sha256": "8b943418ca87b9d1a69b6640ed7a08816b5706498e4b3696099af51b3d1fb549"
+        }
+      },
+      "outputs": {
+        "tree-10": {
+          "path": ".local/tree-10.bin",
+          "sha256": "9628f1eecabcef34c20fe3c1012b9c99d5184dd87a02f51e8707204a7b520ffa"
+        },
+        "tree-11": {
+          "path": ".local/tree-11.bin",
+          "sha256": "e9cb1492f30b157ff6269f61c9655aac363d71d1cbea302448c80a15e99889dd"
+        },
+        "tree-5": {
+          "path": ".local/tree-5.bin",
+          "sha256": "33f711d1e8f9144a788ac48b4ca43110cf97e7fa663150e00c515dcdaa3857c8"
+        },
+        "tree-6": {
+          "path": ".local/tree-6.bin",
+          "sha256": "3f61c935022e5f5b3fb022f52a7170aaafbf18a84a31f4ead1fe9dcfb0d898f1"
+        },
+        "tree-7": {
+          "path": ".local/tree-7.bin",
+          "sha256": "9f4619f6714873a2e4a623b671a1bc063c85da692346f94fd13ba9f0e5eb89e6"
+        },
+        "tree-8": {
+          "path": ".local/tree-8.bin",
+          "sha256": "fdf1c094c944defd87d21fed19d79d23a2b527a77f8e948094d5873c70e356a1"
+        },
+        "tree-9": {
+          "path": ".local/tree-9.bin",
+          "sha256": "96acec03534feac561e699e031aea265c1cb28c475538f92f23d30cb4f45215b"
+        }
+      },
+      "receipt": {
+        "path": "check-11.2/records/pass.json",
+        "sha256": "45be611dbf10bcab8542313e73393e54fbe7c52aa397204c5aae502cffe7554d"
+      },
+      "records": {
+        "degree-10.log": {
+          "path": "check-11.2/records/degree-10.log",
+          "sha256": "c0e11d525bd2927527460feb1a95693687252882e9b0e7a7fee85d12bd15f63f"
+        },
+        "degree-11.log": {
+          "path": "check-11.2/records/degree-11.log",
+          "sha256": "1f533fc3b7365d65be9782f496c2044a46d2daade170a170b31c03e68deaedcc"
+        },
+        "degree-5.log": {
+          "path": "check-11.2/records/degree-5.log",
+          "sha256": "1249c2dd07cb2efa642337c607e77d37c46ab43d04122d0996dfbde15e87fe7a"
+        },
+        "degree-6.log": {
+          "path": "check-11.2/records/degree-6.log",
+          "sha256": "c3da2c6a9a74d8ae849338759369ff02809157af93fd9e43ae07b5f3d95aca73"
+        },
+        "degree-7.log": {
+          "path": "check-11.2/records/degree-7.log",
+          "sha256": "26ccf89d39e9d29f1379e9fa753718da7becdcd886457760a1b3552ec1c48557"
+        },
+        "degree-8.log": {
+          "path": "check-11.2/records/degree-8.log",
+          "sha256": "6569624c122894c23c807ddec0064b48e6e8726abf98fc9e85e3f9e46e2f2b47"
+        },
+        "degree-9.log": {
+          "path": "check-11.2/records/degree-9.log",
+          "sha256": "56ad14ce046c8ac3e5a946514996b73e2138d8aa6fdb7a62f433742ded991ab9"
+        },
+        "run.log": {
+          "path": "check-11.2/records/run.log",
+          "sha256": "ff6bf082ffcab05f30ee62c1a483e5fa932a83774335f7bdadfdd326047bbbb1"
+        }
+      },
+      "relies_on": [
+        {
+          "check": "11.1",
+          "receipt": {
+            "path": "check-11.1/records/pass.json",
+            "sha256": "055620045ede8403079c45670ddeb5bddf2e6d80df1980c4852425d302fb40a4"
+          }
+        },
+        {
+          "check": "7.1",
+          "receipt": {
+            "path": "check-7.1/records/pass.json",
+            "sha256": "28af579654191bcd4294d15431cec34e576ea8980a7682a2edd8886f6fcae0b5"
+          }
+        }
+      ],
+      "status": "pass",
+      "toolchain": {
+        "cargo": "cargo 1.97.0 (c980f4866 2026-06-30)",
+        "rustc": "rustc 1.97.0 (2d8144b78 2026-07-07)"
+      }
+    }
+  ],
+  "external_source": {
+    "acquisition": "manual",
+    "files": {
+      "L_42": "a66cb6274385dcd3867365e1ec5db39ca0dbb0063e996f2d2c8595dd2b0293e2",
+      "U_2822.conf": "61768599e85a45ff9bc884de06918d99c2c08cf68a6ad1048edd5d5f6f83c74d",
+      "p10_2822": "69af13ed19c2c020efda83a9e700e77e4b265bc2b48acf882ccc050eac6b8a74",
+      "p11_2822": "c28cce78fc983657900d424aa98e86ddff509a90430bb927631b466952f4748f",
+      "p5_2822": "8479ae793a83d7f143e8f1be7c9a0077399fa26a7af0562ef5f6262cea2b67a7",
+      "p6_2822": "efc7648c3bddbc2cca0af86079cfbc7b67f1cf845929fe3ff893f754602d99f1",
+      "p7_2822": "70d13ebcd987570b2f8bee7542a2879eba7def6c7619915d30b5251ad01cbd72",
+      "p8_2822": "287d704938001493e6386cdcf701fed78f64fe5f13b16931dfd43d2bae7b6625",
+      "p9_2822": "f770cad6e561f162e9bb03d00fdde938d6fb8ab60add1f718d29077781bd7899"
+    },
+    "manifest": {
+      "path": "converters/ancillary.sha256",
+      "sha256": "1d318a05c52b775803b1212a23ed48f94c0bca59e4e7dc0901befbecc1bc79d2"
+    },
+    "paper": "arXiv:0905.0043v3",
+    "section": "Ancillary files",
+    "url": "https://arxiv.org/abs/0905.0043v3"
+  },
+  "preparation": {
+    "command": "target/release/prepare \"$ANCILLARY_DIRECTORY\"",
+    "manifest": {
+      "path": "converters/derived.sha256",
+      "sha256": "2a0d7933b8b0bf7bb6d9aa8795da81783183e6a0e92cc943c21d1c0bd002a36e"
+    },
+    "outputs": {
+      "U_2822-body.json": {
+        "path": ".local/U_2822-body.json",
+        "sha256": "91c964c7be6b84268240cd6fa3777c197eaf841250141915ea908bd337be9781"
+      },
+      "l42_rules.json": {
+        "path": ".local/l42_rules.json",
+        "sha256": "fd30057bf36f524d2180b61171ac67c52c3a89791e28d54a1cee449211992db8"
+      },
+      "l42_rules_ch10.json": {
+        "path": ".local/l42_rules_ch10.json",
+        "sha256": "8a8982518fcde54f8202bf07d6fcabb132484feaf46a2915b06f8f44e82f8039"
+      }
+    },
+    "record": {
+      "path": "converters/records/prepare.log",
+      "sha256": "97311eff302256e7363c2dfcca5cc5281f3fd653e684a6b8bd995a54aadd7081"
+    }
+  },
+  "schema_version": 2
+}

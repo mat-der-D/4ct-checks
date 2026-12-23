@@ -1,0 +1,69 @@
+$ target/release/run 11.2 --threads 16 --ancillary ANCILLARY_DIRECTORY
+Interval rules in the table: at most 11 (name, interval) pairs in one rule (the book's bound uses 11).
+PASS d=5 outer_splits=383 configuration=181 charge=203 own_trees=0 own_splits=0 own_configuration=0 own_estimate=0 singleton_estimates=692 depth=15 own_depth=0
+Items (1)–(4) passed for d=5.
+Book's census (表11.8), d=5: base-tree vertices 767, detail-tree vertices 692, base-tree charge leaves 203, detail-tree estimate leaves 692
+Of these, one-vertex detail trees (a lone estimate leaf), d=5: 692
+Configuration leaves of the base and detail trees, d=5: 181
+Book's bound 2·S_d·r_d·11·2 on interval endpoint comparisons, d=5: S_d = 692, r_d = 10, bound 304,480
+Certificate SHA-256: 8479ae793a83d7f143e8f1be7c9a0077399fa26a7af0562ef5f6262cea2b67a7
+Choice SHA-256: 11d170f921fde668d5afbd2be6bceb2adcf2c8c27e1cff7c8f92b7f2c5e8b7cc
+Tree SHA-256: 33f711d1e8f9144a788ac48b4ca43110cf97e7fa663150e00c515dcdaa3857c8 (.local/tree-5.bin, 7362 bytes)
+PASS d=6 outer_splits=57608 configuration=31473 charge=26136 own_trees=0 own_splits=0 own_configuration=0 own_estimate=0 singleton_estimates=132658 depth=36 own_depth=0
+Items (1)–(4) passed for d=6.
+Book's census (表11.8), d=6: base-tree vertices 115,217, detail-tree vertices 132,658, base-tree charge leaves 26,136, detail-tree estimate leaves 132,658
+Of these, one-vertex detail trees (a lone estimate leaf), d=6: 132,658
+Configuration leaves of the base and detail trees, d=6: 31,473
+Book's bound 2·S_d·r_d·11·2 on interval endpoint comparisons, d=6: S_d = 132,658, r_d = 22, bound 128,412,944
+Certificate SHA-256: efc7648c3bddbc2cca0af86079cfbc7b67f1cf845929fe3ff893f754602d99f1
+Choice SHA-256: 31b6cc645da062ce722a0a308fc4466fa5d3e1263b521cea3f1fe3f71841f6f2
+Tree SHA-256: 3f61c935022e5f5b3fb022f52a7170aaafbf18a84a31f4ead1fe9dcfb0d898f1 (.local/tree-6.bin, 1330075 bytes)
+PASS d=7 outer_splits=564945 configuration=168778 charge=396168 own_trees=1307787 own_splits=14765958 own_configuration=5421882 own_estimate=10651863 singleton_estimates=1134083 depth=50 own_depth=20
+Items (1)–(4) passed for d=7.
+Book's census (表11.8), d=7: base-tree vertices 1,129,891, detail-tree vertices 31,973,786, base-tree charge leaves 396,168, detail-tree estimate leaves 11,785,946
+Of these, one-vertex detail trees (a lone estimate leaf), d=7: 1,134,083
+Configuration leaves of the base and detail trees, d=7: 5,590,660
+Book's bound 2·S_d·r_d·11·2 on interval endpoint comparisons, d=7: S_d = 11,785,946, r_d = 141, bound 73,120,008,984
+Certificate SHA-256: 70d13ebcd987570b2f8bee7542a2879eba7def6c7619915d30b5251ad01cbd72
+Choice SHA-256: e920cdb7a601352ff5533cd04edf2a612e4e62d0c4f012855a55f4a30df570ac
+Tree SHA-256: 9f4619f6714873a2e4a623b671a1bc063c85da692346f94fd13ba9f0e5eb89e6 (.local/tree-7.bin, 162130194 bytes)
+PASS d=8 outer_splits=584745 configuration=172367 charge=412379 own_trees=1831507 own_splits=29002507 own_configuration=10017056 own_estimate=20816958 singleton_estimates=1054891 depth=50 own_depth=21
+Items (1)–(4) passed for d=8.
+Book's census (表11.8), d=8: base-tree vertices 1,169,491, detail-tree vertices 60,891,412, base-tree charge leaves 412,379, detail-tree estimate leaves 21,871,849
+Of these, one-vertex detail trees (a lone estimate leaf), d=8: 1,054,891
+Configuration leaves of the base and detail trees, d=8: 10,189,423
+Book's bound 2·S_d·r_d·11·2 on interval endpoint comparisons, d=8: S_d = 21,871,849, r_d = 72, bound 69,290,017,632
+Certificate SHA-256: 287d704938001493e6386cdcf701fed78f64fe5f13b16931dfd43d2bae7b6625
+Choice SHA-256: 1f047cd74c652b5dca856ffcc7c918f4c647f61f1c7f7c7c67d85bd2db03324e
+Tree SHA-256: fdf1c094c944defd87d21fed19d79d23a2b527a77f8e948094d5873c70e356a1 (.local/tree-8.bin, 282878503 bytes)
+PASS d=9 outer_splits=125202 configuration=33127 charge=92076 own_trees=566613 own_splits=18788385 own_configuration=6027213 own_estimate=13327785 singleton_estimates=156231 depth=48 own_depth=23
+Items (1)–(4) passed for d=9.
+Book's census (表11.8), d=9: base-tree vertices 250,405, detail-tree vertices 38,299,614, base-tree charge leaves 92,076, detail-tree estimate leaves 13,484,016
+Of these, one-vertex detail trees (a lone estimate leaf), d=9: 156,231
+Configuration leaves of the base and detail trees, d=9: 6,060,340
+Book's bound 2·S_d·r_d·11·2 on interval endpoint comparisons, d=9: S_d = 13,484,016, r_d = 65, bound 38,564,285,760
+Certificate SHA-256: f770cad6e561f162e9bb03d00fdde938d6fb8ab60add1f718d29077781bd7899
+Choice SHA-256: ade67738c00e71265763cb86a9fa1c15260263164f51f402032f16aad91b159a
+Tree SHA-256: 96acec03534feac561e699e031aea265c1cb28c475538f92f23d30cb4f45215b (.local/tree-9.bin, 165910665 bytes)
+PASS d=10 outer_splits=28698 configuration=7215 charge=21484 own_trees=164592 own_splits=9013768 own_configuration=2276660 own_estimate=6901700 singleton_estimates=36894 depth=45 own_depth=27
+Items (1)–(4) passed for d=10.
+Book's census (表11.8), d=10: base-tree vertices 57,397, detail-tree vertices 18,229,022, base-tree charge leaves 21,484, detail-tree estimate leaves 6,938,594
+Of these, one-vertex detail trees (a lone estimate leaf), d=10: 36,894
+Configuration leaves of the base and detail trees, d=10: 2,283,875
+Book's bound 2·S_d·r_d·11·2 on interval endpoint comparisons, d=10: S_d = 6,938,594, r_d = 65, bound 19,844,378,840
+Certificate SHA-256: 69af13ed19c2c020efda83a9e700e77e4b265bc2b48acf882ccc050eac6b8a74
+Choice SHA-256: af545b730d8338cc5c075a2538ead54bad66e2f8efa98fbdcd1e007486b261b7
+Tree SHA-256: 9628f1eecabcef34c20fe3c1012b9c99d5184dd87a02f51e8707204a7b520ffa (.local/tree-10.bin, 72744088 bytes)
+PASS d=11 outer_splits=3722 configuration=770 charge=2953 own_trees=29984 own_splits=1019972 own_configuration=297268 own_estimate=752688 singleton_estimates=1811 depth=35 own_depth=21
+Items (1)–(4) passed for d=11.
+Book's census (表11.8), d=11: base-tree vertices 7,445, detail-tree vertices 2,071,739, base-tree charge leaves 2,953, detail-tree estimate leaves 754,499
+Of these, one-vertex detail trees (a lone estimate leaf), d=11: 1,811
+Configuration leaves of the base and detail trees, d=11: 298,038
+Book's bound 2·S_d·r_d·11·2 on interval endpoint comparisons, d=11: S_d = 754,499, r_d = 65, bound 2,157,867,140
+Certificate SHA-256: c28cce78fc983657900d424aa98e86ddff509a90430bb927631b466952f4748f
+Choice SHA-256: 51f2c06324b19a07f2b6ae6dc919cefbddab951887e362f2378ea8502a5a182e
+Tree SHA-256: e9cb1492f30b157ff6269f61c9655aac363d71d1cbea302448c80a15e99889dd (.local/tree-11.bin, 8549300 bytes)
+Book's census (表11.8), total of the checked degrees: base-tree vertices 2,730,613, detail-tree vertices 151,598,923, base-tree charge leaves 951,399, detail-tree estimate leaves 54,968,254
+All vertices of the base and detail trees, checked degrees: 154,329,536
+Configuration leaves of the base and detail trees, checked degrees: 24,453,990
+Book's bound on interval endpoint comparisons, checked degrees: 203,105,275,780

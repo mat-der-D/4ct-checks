@@ -1,0 +1,4 @@
+$ target/release/run 7.2 --threads 16
+PASS 2822 numbered graphs, all reached empty tables
+Candidate stages: 31192
+Largest initial table: 1688660. Matching membership tests: 17508634104.

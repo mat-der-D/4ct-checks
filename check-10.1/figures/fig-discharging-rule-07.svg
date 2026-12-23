@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 403" role="img"><title>放電規則7</title><g data-role="decoration"><rect width="100%" height="100%" fill="white"/></g><g font-family="Noto Serif CJK JP, serif">
+<g data-role="panel" data-rule="7">
+<path data-role="designated-face" d="M0,40L380,40L380,401L0,401ZM119.85,341.69L259.85,341.69L329.85,220.45L259.85,99.21L119.85,99.21L49.85,220.45Z" fill="#eceff1" fill-rule="evenodd"/>
+<g data-role="decoration"><rect x="167.15" y="349.39" width="45.4" height="18.0" rx="3" fill="white" fill-opacity="0.85"/><rect x="87.62" y="342.56" width="15.9" height="18.0" rx="3" fill="white" fill-opacity="0.85"/><rect x="234.9" y="358.24" width="49.9" height="18.0" rx="3" fill="white" fill-opacity="0.85"/><rect x="156.06" y="198.88" width="15.9" height="18.0" rx="3" fill="white" fill-opacity="0.85"/><rect x="17.93" y="210.74" width="15.9" height="18.0" rx="3" fill="white" fill-opacity="0.85"/><rect x="346.17" y="202.68" width="15.9" height="18.0" rx="3" fill="white" fill-opacity="0.85"/><rect x="87.11" y="65.18" width="42.7" height="18.0" rx="3" fill="white" fill-opacity="0.85"/><rect x="238.5" y="64.76" width="42.7" height="18.0" rx="3" fill="white" fill-opacity="0.85"/></g>
+<text data-role="heading" x="2" y="18" font-size="19" fill="#263544" font-weight="bold">規則7</text>
+<text data-role="designated-face-caption" x="370" y="64" font-size="17" fill="#5f6b7a" text-anchor="end">指定面</text>
+<line data-role="edge" x1="119.85" y1="341.69" x2="259.85" y2="341.69" stroke="#263544" stroke-width="2.2" stroke-linecap="round"/>
+<line data-role="edge" x1="119.85" y1="341.69" x2="189.85" y2="220.5" stroke="#263544" stroke-width="2.2" stroke-linecap="round"/>
+<line data-role="edge" x1="119.85" y1="341.69" x2="49.85" y2="220.45" stroke="#263544" stroke-width="2.2" stroke-linecap="round"/>
+<line data-role="edge" x1="259.85" y1="341.69" x2="189.85" y2="220.5" stroke="#263544" stroke-width="2.2" stroke-linecap="round"/>
+<line data-role="edge" x1="259.85" y1="341.69" x2="329.85" y2="220.45" stroke="#263544" stroke-width="2.2" stroke-linecap="round"/>
+<line data-role="edge" x1="189.85" y1="220.5" x2="49.85" y2="220.45" stroke="#263544" stroke-width="2.2" stroke-linecap="round"/>
+<line data-role="edge" x1="189.85" y1="220.5" x2="329.85" y2="220.45" stroke="#263544" stroke-width="2.2" stroke-linecap="round"/>
+<line data-role="edge" x1="189.85" y1="220.5" x2="119.85" y2="99.21" stroke="#263544" stroke-width="2.2" stroke-linecap="round"/>
+<line data-role="edge" x1="189.85" y1="220.5" x2="259.85" y2="99.21" stroke="#263544" stroke-width="2.2" stroke-linecap="round"/>
+<line data-role="edge" x1="49.85" y1="220.45" x2="119.85" y2="99.21" stroke="#263544" stroke-width="2.2" stroke-linecap="round"/>
+<line data-role="edge" x1="329.85" y1="220.45" x2="259.85" y2="99.21" stroke="#263544" stroke-width="2.2" stroke-linecap="round"/>
+<line data-role="edge" x1="119.85" y1="99.21" x2="259.85" y2="99.21" stroke="#263544" stroke-width="2.2" stroke-linecap="round"/>
+<g data-role="arrow"><line x1="135.85" y1="341.69" x2="231.85" y2="341.69" stroke="#176da4" stroke-width="3.2"/><polygon points="243.85,341.69 231.85,348.19 231.85,335.19" fill="#176da4"/></g>
+<text data-role="charge" x="189.85" y="363.79" font-size="17" fill="#176da4" text-anchor="middle">1/10</text>
+<text data-role="degree" x="95.57" y="356.96" font-size="17" fill="#d9822b" text-anchor="middle">6</text>
+<text data-role="degree" x="259.85" y="372.64" font-size="17" fill="#d9822b" text-anchor="middle">7以上</text>
+<text data-role="degree" x="164.01" y="213.28" font-size="17" fill="#d9822b" text-anchor="middle">6</text>
+<text data-role="degree" x="25.88" y="225.14" font-size="17" fill="#d9822b" text-anchor="middle">6</text>
+<text data-role="degree" x="354.12" y="217.08" font-size="17" fill="#d9822b" text-anchor="middle">5</text>
+<text data-role="degree" x="108.46" y="79.58" font-size="17" fill="#d9822b" text-anchor="middle">5〜6</text>
+<text data-role="degree" x="259.85" y="79.16" font-size="17" fill="#d9822b" text-anchor="middle">5〜6</text>
+<g data-role="vertex" data-pos="0"><circle cx="119.85" cy="341.69" r="13" fill="#263544"/><text x="119.85" y="347.69" font-size="17" fill="white" text-anchor="middle" font-weight="bold">0</text></g>
+<g data-role="vertex" data-pos="1"><circle cx="259.85" cy="341.69" r="13" fill="#263544"/><text x="259.85" y="347.69" font-size="17" fill="white" text-anchor="middle" font-weight="bold">1</text></g>
+<g data-role="vertex" data-pos="3"><circle cx="189.85" cy="220.5" r="13" fill="#263544"/><text x="189.85" y="226.5" font-size="17" fill="white" text-anchor="middle" font-weight="bold">3</text></g>
+<g data-role="vertex" data-pos="5"><circle cx="49.85" cy="220.45" r="13" fill="#263544"/><text x="49.85" y="226.45" font-size="17" fill="white" text-anchor="middle" font-weight="bold">5</text></g>
+<g data-role="vertex" data-pos="7"><circle cx="329.85" cy="220.45" r="13" fill="#263544"/><text x="329.85" y="226.45" font-size="17" fill="white" text-anchor="middle" font-weight="bold">7</text></g>
+<g data-role="vertex" data-pos="9"><circle cx="119.85" cy="99.21" r="13" fill="#263544"/><text x="119.85" y="105.21" font-size="17" fill="white" text-anchor="middle" font-weight="bold">9</text></g>
+<g data-role="vertex" data-pos="11"><circle cx="259.85" cy="99.21" r="13" fill="#263544"/><text x="259.85" y="105.21" font-size="15" fill="white" text-anchor="middle" font-weight="bold">11</text></g>
+<text data-role="face-label" x="189.85" y="307.24" font-size="17" fill="#263544" text-anchor="middle" font-weight="400">ア</text>
+<text data-role="face-label" x="119.85" y="266.83" font-size="17" fill="#263544" text-anchor="middle" font-weight="400">イ</text>
+<text data-role="face-label" x="119.85" y="186" font-size="17" fill="#263544" text-anchor="middle" font-weight="400">ウ</text>
+<text data-role="face-label" x="189.85" y="145.59" font-size="17" fill="#263544" text-anchor="middle" font-weight="400">エ</text>
+<text data-role="face-label" x="259.85" y="266.83" font-size="17" fill="#263544" text-anchor="middle" font-weight="400">オ</text>
+</g>
+</g></svg>

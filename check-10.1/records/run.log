@@ -1,0 +1,130 @@
+$ target/release/run 10.1
+sha256 6bade0dc0c26cfb0e7baa1e3e6b1dc838112997fd7f1f1f6e8f297cf94cf84fe  check-10.1/figures/fig-discharging-rule-01.svg
+sha256 e0e81e81a7192992942608a9a1b663233f1c6142c4f2b28a7aa104703b0646ac  check-10.1/figures/fig-discharging-rule-02.svg
+sha256 8de96a4898a53da80c42df51821bfecc13c5dac956859d56fb43579800a4a8f3  check-10.1/figures/fig-discharging-rule-03.svg
+sha256 7d19f08808143821ab60c935ad60fc918b52f780c83fece074a6ac154f8cad9d  check-10.1/figures/fig-discharging-rule-04.svg
+sha256 6ca80102e7b4b262b2eed5d5010545112daa9917466f21f3ebaccca5edf86c6c  check-10.1/figures/fig-discharging-rule-05.svg
+sha256 4247bf6b576e73c5a3cd1ab78539c5b2661ae3656c606ad5a601bdd9159264b0  check-10.1/figures/fig-discharging-rule-06.svg
+sha256 77c8e9772042e3c0b184aa8c732ca9c91f19b44a8908e62f9fab7db1646294ca  check-10.1/figures/fig-discharging-rule-07.svg
+sha256 035f88ce689a73874d04711db72cb2a47dab6088023dc02e0adbf7af12114955  check-10.1/figures/fig-discharging-rule-08.svg
+sha256 e0157252d9ac9c0b12207191b72abb5c68f894d02f244c75ba5136858003b60a  check-10.1/figures/fig-discharging-rule-09.svg
+sha256 b06f5bdd2ef32371713b18266fdc2d0561eaa1dae33e84a49890ee8a6cef2b0b  check-10.1/figures/fig-discharging-rule-10.svg
+sha256 86cac70ab3ce6311636d45f4e7eb3ad34996ed11fa38c660f6cebe03d4d9d843  check-10.1/figures/fig-discharging-rule-11.svg
+sha256 96e4a2b485d3f537abdb56561657065a99d101b369222cf6aa176fde0ab01246  check-10.1/figures/fig-discharging-rule-12.svg
+sha256 4617655ebad6983b5f7b9b30f539576abde7332c2a3af97b030a7a31c6144254  check-10.1/figures/fig-discharging-rule-13.svg
+sha256 5e1f3ad40ed21def411d892557115f9daadd6a2e545097a64869eff4aeb7d800  check-10.1/figures/fig-discharging-rule-14.svg
+sha256 4ae3d2823e487e54ec7c5d5830aea65e69d6d99c28f515c04e051dc450bc4449  check-10.1/figures/fig-discharging-rule-15.svg
+sha256 594af16facb05f0456f720a3eaef853a5e150a7cf51db6a12195e34e75341c31  check-10.1/figures/fig-discharging-rule-16.svg
+sha256 3ad1fad06abbc6ff30dda8888d80493b1d06925641234785636d5701d5c094d1  check-10.1/figures/fig-discharging-rule-17.svg
+sha256 d9d8c28ed77b77a7f32eeff6a82ddcf9f1c74742b38ae06b078ec2f5be042455  check-10.1/figures/fig-discharging-rule-18.svg
+sha256 5add51ec4b620587ab683683772978aec46f17e766d4e41c18ac9a73392012e9  check-10.1/figures/fig-discharging-rule-19.svg
+sha256 d6a0f0b5c0e7d02a59a990e0a20d7b0211f65238a07ec4043beb39e2307259c0  check-10.1/figures/fig-discharging-rule-20.svg
+sha256 b8ab3c0573d4115ed8781211ccd62384203550f3797d9e1872fb27a6f6c8169d  check-10.1/figures/fig-discharging-rule-21.svg
+sha256 4d8848859b113c9898357a04946a6a635b93d57d0a5521140501cea881599882  check-10.1/figures/fig-discharging-rule-22.svg
+sha256 34cf8be471054edd0cbb27f546c76cbc4a4b9d11e49ef268ae29dcb5e51b1dcd  check-10.1/figures/fig-discharging-rule-23.svg
+sha256 b2d432a67c63143721e6ae3da1a39c754fbc90d9b701975d4045538a1f8f52ba  check-10.1/figures/fig-discharging-rule-24.svg
+sha256 a3a08578f216b0968f1208e8ec68549c46bc6f4e28e2f251a877d6edee0c9136  check-10.1/figures/fig-discharging-rule-25.svg
+sha256 2b9f6045d2058a69087110f6345425368364820d3fd34cb06dc71c97da629b57  check-10.1/figures/fig-discharging-rule-26.svg
+sha256 b7c56de9231140d80cc0960f495c1e7cc6dda64c55417e1545e859d36adca3e8  check-10.1/figures/fig-discharging-rule-27.svg
+sha256 871ea91904fdabab0b714d8ee41c34ecf750b3772bd103ac2b80646b502c9925  check-10.1/figures/fig-discharging-rule-28.svg
+sha256 7ce2d20dd7c201fab85ed6ac09e5ba03749ced27ec7bfbf511adf3a72e3f39aa  check-10.1/figures/fig-discharging-rule-29.svg
+sha256 a8179b86d7a55c9bf95e7200e456770c34a10c74ce47fe98bc60072799fcdc24  check-10.1/figures/fig-discharging-rule-30.svg
+sha256 fa0fd64453b489dcfc3e2ef16b196d0ad0027e629ae7b0fdb96f471cb55445fc  check-10.1/figures/fig-discharging-rule-31.svg
+sha256 91ac6eca607af10ad5fb783f7a67d86c3da37436e69aa4b753770ab064a119c4  check-10.1/figures/fig-discharging-rule-32.svg
+sha256 67a9666ec6ad480df8c06fe06fe1e252ca402dd9f2b238344ddd6dff80a791de  check-10.1/figures/fig-discharging-rule-33.svg
+sha256 995875f2148d22af99cef9ae10ee67ca4bf9aa31188f6361c260a00a10258c2d  check-10.1/figures/fig-discharging-rule-34.svg
+sha256 3e8b96f6a60496f25d011bbbd7e132d6a91656933524b710b624a9167a7aeebd  check-10.1/figures/fig-discharging-rule-35.svg
+sha256 37128e907d98e2e2d36ee14662575d194145dc18912538355fb3e5a99abeb9c6  check-10.1/figures/fig-discharging-rule-36.svg
+sha256 fde0a803b166a28ac744e639474c412ce712b2543d0904b9b97566722f7fbdef  check-10.1/figures/fig-discharging-rule-37.svg
+sha256 78adb8e660e845726dfcd62c3d1147dd3f6ea6601917c588ace25a241a1cb627  check-10.1/figures/fig-discharging-rule-38.svg
+sha256 04172625f45002c0545b3b9ac587dd55d7fea741d8de04fd89c39abccbc2b605  check-10.1/figures/fig-discharging-rule-39.svg
+sha256 b8dad666794c7c82890095b8978eb21fb21811d48f312ce4a96c3a0d139d3b8b  check-10.1/figures/fig-discharging-rule-40.svg
+sha256 e7331d552bb2d491b958d1a4cc0c188fdb0d3e333eaf4322fea7fbb15c661dd6  check-10.1/figures/fig-discharging-rule-41.svg
+sha256 b3194d582f984c367d1750daf0c64f5207b403c58f6975bae023d3ceae3bc582  check-10.1/figures/fig-discharging-rule-42.svg
+PASS SVG fields rule 1: vertex positions, ordered endpoints, edges, nonedges, clockwise orders, directed face walks, designated walk, degree intervals, transfer
+PASS SVG tracing rule 1: 0 labels for 0 non-root positions, 0 unused triangles
+PASS SVG fields rule 2: vertex positions, ordered endpoints, edges, nonedges, clockwise orders, directed face walks, designated walk, degree intervals, transfer
+PASS SVG tracing rule 2: 1 labels for 1 non-root positions, 0 unused triangles
+PASS SVG fields rule 3: vertex positions, ordered endpoints, edges, nonedges, clockwise orders, directed face walks, designated walk, degree intervals, transfer
+PASS SVG tracing rule 3: 2 labels for 2 non-root positions, 0 unused triangles
+PASS SVG fields rule 4: vertex positions, ordered endpoints, edges, nonedges, clockwise orders, directed face walks, designated walk, degree intervals, transfer
+PASS SVG tracing rule 4: 3 labels for 3 non-root positions, 0 unused triangles
+PASS SVG fields rule 5: vertex positions, ordered endpoints, edges, nonedges, clockwise orders, directed face walks, designated walk, degree intervals, transfer
+PASS SVG tracing rule 5: 4 labels for 4 non-root positions, 0 unused triangles
+PASS SVG fields rule 6: vertex positions, ordered endpoints, edges, nonedges, clockwise orders, directed face walks, designated walk, degree intervals, transfer
+PASS SVG tracing rule 6: 4 labels for 4 non-root positions, 1 unused triangles
+PASS SVG fields rule 7: vertex positions, ordered endpoints, edges, nonedges, clockwise orders, directed face walks, designated walk, degree intervals, transfer
+PASS SVG tracing rule 7: 5 labels for 5 non-root positions, 1 unused triangles
+PASS SVG fields rule 8: vertex positions, ordered endpoints, edges, nonedges, clockwise orders, directed face walks, designated walk, degree intervals, transfer
+PASS SVG tracing rule 8: 2 labels for 2 non-root positions, 0 unused triangles
+PASS SVG fields rule 9: vertex positions, ordered endpoints, edges, nonedges, clockwise orders, directed face walks, designated walk, degree intervals, transfer
+PASS SVG tracing rule 9: 3 labels for 3 non-root positions, 0 unused triangles
+PASS SVG fields rule 10: vertex positions, ordered endpoints, edges, nonedges, clockwise orders, directed face walks, designated walk, degree intervals, transfer
+PASS SVG tracing rule 10: 4 labels for 4 non-root positions, 0 unused triangles
+PASS SVG fields rule 11: vertex positions, ordered endpoints, edges, nonedges, clockwise orders, directed face walks, designated walk, degree intervals, transfer
+PASS SVG tracing rule 11: 4 labels for 4 non-root positions, 0 unused triangles
+PASS SVG fields rule 12: vertex positions, ordered endpoints, edges, nonedges, clockwise orders, directed face walks, designated walk, degree intervals, transfer
+PASS SVG tracing rule 12: 5 labels for 5 non-root positions, 0 unused triangles
+PASS SVG fields rule 13: vertex positions, ordered endpoints, edges, nonedges, clockwise orders, directed face walks, designated walk, degree intervals, transfer
+PASS SVG tracing rule 13: 5 labels for 5 non-root positions, 0 unused triangles
+PASS SVG fields rule 14: vertex positions, ordered endpoints, edges, nonedges, clockwise orders, directed face walks, designated walk, degree intervals, transfer
+PASS SVG tracing rule 14: 6 labels for 6 non-root positions, 0 unused triangles
+PASS SVG fields rule 15: vertex positions, ordered endpoints, edges, nonedges, clockwise orders, directed face walks, designated walk, degree intervals, transfer
+PASS SVG tracing rule 15: 6 labels for 6 non-root positions, 0 unused triangles
+PASS SVG fields rule 16: vertex positions, ordered endpoints, edges, nonedges, clockwise orders, directed face walks, designated walk, degree intervals, transfer
+PASS SVG tracing rule 16: 6 labels for 6 non-root positions, 0 unused triangles
+PASS SVG fields rule 17: vertex positions, ordered endpoints, edges, nonedges, clockwise orders, directed face walks, designated walk, degree intervals, transfer
+PASS SVG tracing rule 17: 5 labels for 5 non-root positions, 1 unused triangles
+PASS SVG fields rule 18: vertex positions, ordered endpoints, edges, nonedges, clockwise orders, directed face walks, designated walk, degree intervals, transfer
+PASS SVG tracing rule 18: 5 labels for 5 non-root positions, 0 unused triangles
+PASS SVG fields rule 19: vertex positions, ordered endpoints, edges, nonedges, clockwise orders, directed face walks, designated walk, degree intervals, transfer
+PASS SVG tracing rule 19: 6 labels for 6 non-root positions, 0 unused triangles
+PASS SVG fields rule 20: vertex positions, ordered endpoints, edges, nonedges, clockwise orders, directed face walks, designated walk, degree intervals, transfer
+PASS SVG tracing rule 20: 5 labels for 5 non-root positions, 0 unused triangles
+PASS SVG fields rule 21: vertex positions, ordered endpoints, edges, nonedges, clockwise orders, directed face walks, designated walk, degree intervals, transfer
+PASS SVG tracing rule 21: 9 labels for 9 non-root positions, 1 unused triangles
+PASS SVG fields rule 22: vertex positions, ordered endpoints, edges, nonedges, clockwise orders, directed face walks, designated walk, degree intervals, transfer
+PASS SVG tracing rule 22: 4 labels for 4 non-root positions, 0 unused triangles
+PASS SVG fields rule 23: vertex positions, ordered endpoints, edges, nonedges, clockwise orders, directed face walks, designated walk, degree intervals, transfer
+PASS SVG tracing rule 23: 4 labels for 4 non-root positions, 0 unused triangles
+PASS SVG fields rule 24: vertex positions, ordered endpoints, edges, nonedges, clockwise orders, directed face walks, designated walk, degree intervals, transfer
+PASS SVG tracing rule 24: 7 labels for 7 non-root positions, 1 unused triangles
+PASS SVG fields rule 25: vertex positions, ordered endpoints, edges, nonedges, clockwise orders, directed face walks, designated walk, degree intervals, transfer
+PASS SVG tracing rule 25: 6 labels for 6 non-root positions, 0 unused triangles
+PASS SVG fields rule 26: vertex positions, ordered endpoints, edges, nonedges, clockwise orders, directed face walks, designated walk, degree intervals, transfer
+PASS SVG tracing rule 26: 6 labels for 6 non-root positions, 0 unused triangles
+PASS SVG fields rule 27: vertex positions, ordered endpoints, edges, nonedges, clockwise orders, directed face walks, designated walk, degree intervals, transfer
+PASS SVG tracing rule 27: 5 labels for 5 non-root positions, 0 unused triangles
+PASS SVG fields rule 28: vertex positions, ordered endpoints, edges, nonedges, clockwise orders, directed face walks, designated walk, degree intervals, transfer
+PASS SVG tracing rule 28: 7 labels for 7 non-root positions, 1 unused triangles
+PASS SVG fields rule 29: vertex positions, ordered endpoints, edges, nonedges, clockwise orders, directed face walks, designated walk, degree intervals, transfer
+PASS SVG tracing rule 29: 4 labels for 4 non-root positions, 0 unused triangles
+PASS SVG fields rule 30: vertex positions, ordered endpoints, edges, nonedges, clockwise orders, directed face walks, designated walk, degree intervals, transfer
+PASS SVG tracing rule 30: 10 labels for 10 non-root positions, 2 unused triangles
+PASS SVG fields rule 31: vertex positions, ordered endpoints, edges, nonedges, clockwise orders, directed face walks, designated walk, degree intervals, transfer
+PASS SVG tracing rule 31: 6 labels for 6 non-root positions, 0 unused triangles
+PASS SVG fields rule 32: vertex positions, ordered endpoints, edges, nonedges, clockwise orders, directed face walks, designated walk, degree intervals, transfer
+PASS SVG tracing rule 32: 8 labels for 8 non-root positions, 1 unused triangles
+PASS SVG fields rule 33: vertex positions, ordered endpoints, edges, nonedges, clockwise orders, directed face walks, designated walk, degree intervals, transfer
+PASS SVG tracing rule 33: 8 labels for 8 non-root positions, 0 unused triangles
+PASS SVG fields rule 34: vertex positions, ordered endpoints, edges, nonedges, clockwise orders, directed face walks, designated walk, degree intervals, transfer
+PASS SVG tracing rule 34: 10 labels for 10 non-root positions, 1 unused triangles
+PASS SVG fields rule 35: vertex positions, ordered endpoints, edges, nonedges, clockwise orders, directed face walks, designated walk, degree intervals, transfer
+PASS SVG tracing rule 35: 7 labels for 7 non-root positions, 0 unused triangles
+PASS SVG fields rule 36: vertex positions, ordered endpoints, edges, nonedges, clockwise orders, directed face walks, designated walk, degree intervals, transfer
+PASS SVG tracing rule 36: 10 labels for 10 non-root positions, 1 unused triangles
+PASS SVG fields rule 37: vertex positions, ordered endpoints, edges, nonedges, clockwise orders, directed face walks, designated walk, degree intervals, transfer
+PASS SVG tracing rule 37: 8 labels for 8 non-root positions, 1 unused triangles
+PASS SVG fields rule 38: vertex positions, ordered endpoints, edges, nonedges, clockwise orders, directed face walks, designated walk, degree intervals, transfer
+PASS SVG tracing rule 38: 7 labels for 7 non-root positions, 1 unused triangles
+PASS SVG fields rule 39: vertex positions, ordered endpoints, edges, nonedges, clockwise orders, directed face walks, designated walk, degree intervals, transfer
+PASS SVG tracing rule 39: 4 labels for 4 non-root positions, 0 unused triangles
+PASS SVG fields rule 40: vertex positions, ordered endpoints, edges, nonedges, clockwise orders, directed face walks, designated walk, degree intervals, transfer
+PASS SVG tracing rule 40: 9 labels for 9 non-root positions, 1 unused triangles
+PASS SVG fields rule 41: vertex positions, ordered endpoints, edges, nonedges, clockwise orders, directed face walks, designated walk, degree intervals, transfer
+PASS SVG tracing rule 41: 5 labels for 5 non-root positions, 0 unused triangles
+PASS SVG fields rule 42: vertex positions, ordered endpoints, edges, nonedges, clockwise orders, directed face walks, designated walk, degree intervals, transfer
+PASS SVG tracing rule 42: 7 labels for 7 non-root positions, 0 unused triangles
+SVG totals: 316 vertices, 520 edges, 288 face walks (42 designated).
+Passing SVG tracings: 232 labels, 14 unused triangles across 13 rules with unused triangles.
+Checked 42 SVG panels. Disagreements or read errors: 0.

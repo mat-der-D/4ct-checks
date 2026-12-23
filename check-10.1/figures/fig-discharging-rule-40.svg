@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 403" role="img"><title>放電規則40</title><g data-role="decoration"><rect width="100%" height="100%" fill="white"/></g><g font-family="Noto Serif CJK JP, serif">
+<g data-role="panel" data-rule="40">
+<path data-role="designated-face" d="M0,40L380,40L380,401L0,401ZM38.27,220.55L65.01,302.84L135.01,353.69L221.54,353.69L291.54,302.84L318.27,220.55L291.54,138.26L221.54,87.4L135.01,87.4L65.01,138.26Z" fill="#eceff1" fill-rule="evenodd"/>
+<g data-role="decoration"><rect x="155.57" y="228.25" width="45.4" height="18.0" rx="3" fill="white" fill-opacity="0.85"/><rect x="18.07" y="236.15" width="15.9" height="18.0" rx="3" fill="white" fill-opacity="0.85"/><rect x="312.03" y="254.12" width="49.9" height="18.0" rx="3" fill="white" fill-opacity="0.85"/><rect x="186.98" y="310.15" width="15.9" height="18.0" rx="3" fill="white" fill-opacity="0.85"/><rect x="307.55" y="128.55" width="15.9" height="18.0" rx="3" fill="white" fill-opacity="0.85"/><rect x="132.26" y="369.7" width="15.9" height="18.0" rx="3" fill="white" fill-opacity="0.85"/><rect x="146.47" y="57.4" width="15.9" height="18.0" rx="3" fill="white" fill-opacity="0.85"/><rect x="284.81" y="319.47" width="49.9" height="18.0" rx="3" fill="white" fill-opacity="0.85"/><rect x="217.35" y="53.3" width="49.9" height="18.0" rx="3" fill="white" fill-opacity="0.85"/><rect x="54.45" y="319.25" width="15.9" height="18.0" rx="3" fill="white" fill-opacity="0.85"/><rect x="21.25" y="103.92" width="49.9" height="18.0" rx="3" fill="white" fill-opacity="0.85"/><rect x="225.84" y="369.3" width="15.9" height="18.0" rx="3" fill="white" fill-opacity="0.85"/></g>
+<text data-role="heading" x="2" y="18" font-size="19" fill="#263544" font-weight="bold">規則40</text>
+<text data-role="designated-face-caption" x="370" y="64" font-size="17" fill="#5f6b7a" text-anchor="end">指定面</text>
+<line data-role="edge" x1="38.27" y1="220.55" x2="318.27" y2="220.55" stroke="#263544" stroke-width="2.2" stroke-linecap="round"/>
+<line data-role="edge" x1="38.27" y1="220.55" x2="200.96" y2="290.24" stroke="#263544" stroke-width="2.2" stroke-linecap="round"/>
+<line data-role="edge" x1="38.27" y1="220.55" x2="291.54" y2="138.26" stroke="#263544" stroke-width="2.2" stroke-linecap="round"/>
+<line data-role="edge" x1="38.27" y1="220.55" x2="135.01" y2="353.69" stroke="#263544" stroke-width="2.2" stroke-linecap="round"/>
+<line data-role="edge" x1="38.27" y1="220.55" x2="135.01" y2="87.4" stroke="#263544" stroke-width="2.2" stroke-linecap="round"/>
+<line data-role="edge" x1="38.27" y1="220.55" x2="65.01" y2="302.84" stroke="#263544" stroke-width="2.2" stroke-linecap="round"/>
+<line data-role="edge" x1="38.27" y1="220.55" x2="65.01" y2="138.26" stroke="#263544" stroke-width="2.2" stroke-linecap="round"/>
+<line data-role="edge" x1="318.27" y1="220.55" x2="200.96" y2="290.24" stroke="#263544" stroke-width="2.2" stroke-linecap="round"/>
+<line data-role="edge" x1="318.27" y1="220.55" x2="291.54" y2="138.26" stroke="#263544" stroke-width="2.2" stroke-linecap="round"/>
+<line data-role="edge" x1="318.27" y1="220.55" x2="291.54" y2="302.84" stroke="#263544" stroke-width="2.2" stroke-linecap="round"/>
+<line data-role="edge" x1="200.96" y1="290.24" x2="135.01" y2="353.69" stroke="#263544" stroke-width="2.2" stroke-linecap="round"/>
+<line data-role="edge" x1="200.96" y1="290.24" x2="291.54" y2="302.84" stroke="#263544" stroke-width="2.2" stroke-linecap="round"/>
+<line data-role="edge" x1="200.96" y1="290.24" x2="221.54" y2="353.69" stroke="#263544" stroke-width="2.2" stroke-linecap="round"/>
+<line data-role="edge" x1="291.54" y1="138.26" x2="135.01" y2="87.4" stroke="#263544" stroke-width="2.2" stroke-linecap="round"/>
+<line data-role="edge" x1="291.54" y1="138.26" x2="221.54" y2="87.4" stroke="#263544" stroke-width="2.2" stroke-linecap="round"/>
+<line data-role="edge" x1="135.01" y1="353.69" x2="65.01" y2="302.84" stroke="#263544" stroke-width="2.2" stroke-linecap="round"/>
+<line data-role="edge" x1="135.01" y1="353.69" x2="221.54" y2="353.69" stroke="#263544" stroke-width="2.2" stroke-linecap="round"/>
+<line data-role="edge" x1="135.01" y1="87.4" x2="221.54" y2="87.4" stroke="#263544" stroke-width="2.2" stroke-linecap="round"/>
+<line data-role="edge" x1="135.01" y1="87.4" x2="65.01" y2="138.26" stroke="#263544" stroke-width="2.2" stroke-linecap="round"/>
+<line data-role="edge" x1="291.54" y1="302.84" x2="221.54" y2="353.69" stroke="#263544" stroke-width="2.2" stroke-linecap="round"/>
+<g data-role="arrow"><line x1="54.27" y1="220.55" x2="290.27" y2="220.55" stroke="#176da4" stroke-width="3.2"/><polygon points="302.27,220.55 290.27,227.05 290.27,214.05" fill="#176da4"/></g>
+<text data-role="charge" x="178.27" y="242.65" font-size="17" fill="#176da4" text-anchor="middle">1/10</text>
+<text data-role="degree" x="26.02" y="250.55" font-size="17" fill="#d9822b" text-anchor="middle">8</text>
+<text data-role="degree" x="336.98" y="268.52" font-size="17" fill="#d9822b" text-anchor="middle">7以上</text>
+<text data-role="degree" x="194.93" y="324.55" font-size="17" fill="#d9822b" text-anchor="middle">5</text>
+<text data-role="degree" x="315.5" y="142.95" font-size="17" fill="#d9822b" text-anchor="middle">5</text>
+<text data-role="degree" x="140.21" y="384.1" font-size="17" fill="#d9822b" text-anchor="middle">6</text>
+<text data-role="degree" x="154.42" y="71.8" font-size="17" fill="#d9822b" text-anchor="middle">5</text>
+<text data-role="degree" x="309.76" y="333.87" font-size="17" fill="#d9822b" text-anchor="middle">6以上</text>
+<text data-role="degree" x="242.3" y="67.7" font-size="17" fill="#d9822b" text-anchor="middle">6以上</text>
+<text data-role="degree" x="62.4" y="333.65" font-size="17" fill="#d9822b" text-anchor="middle">5</text>
+<text data-role="degree" x="46.2" y="118.32" font-size="17" fill="#d9822b" text-anchor="middle">7以上</text>
+<text data-role="degree" x="233.79" y="383.7" font-size="17" fill="#d9822b" text-anchor="middle">5</text>
+<g data-role="vertex" data-pos="0"><circle cx="38.27" cy="220.55" r="13" fill="#263544"/><text x="38.27" y="226.55" font-size="17" fill="white" text-anchor="middle" font-weight="bold">0</text></g>
+<g data-role="vertex" data-pos="1"><circle cx="318.27" cy="220.55" r="13" fill="#263544"/><text x="318.27" y="226.55" font-size="17" fill="white" text-anchor="middle" font-weight="bold">1</text></g>
+<g data-role="vertex" data-pos="2"><circle cx="200.96" cy="290.24" r="13" fill="#263544"/><text x="200.96" y="296.24" font-size="17" fill="white" text-anchor="middle" font-weight="bold">2</text></g>
+<g data-role="vertex" data-pos="3"><circle cx="291.54" cy="138.26" r="13" fill="#263544"/><text x="291.54" y="144.26" font-size="17" fill="white" text-anchor="middle" font-weight="bold">3</text></g>
+<g data-role="vertex" data-pos="4"><circle cx="135.01" cy="353.69" r="13" fill="#263544"/><text x="135.01" y="359.69" font-size="17" fill="white" text-anchor="middle" font-weight="bold">4</text></g>
+<g data-role="vertex" data-pos="5"><circle cx="135.01" cy="87.4" r="13" fill="#263544"/><text x="135.01" y="93.4" font-size="17" fill="white" text-anchor="middle" font-weight="bold">5</text></g>
+<g data-role="vertex" data-pos="6"><circle cx="291.54" cy="302.84" r="13" fill="#263544"/><text x="291.54" y="308.84" font-size="17" fill="white" text-anchor="middle" font-weight="bold">6</text></g>
+<g data-role="vertex" data-pos="9"><circle cx="221.54" cy="87.4" r="13" fill="#263544"/><text x="221.54" y="93.4" font-size="17" fill="white" text-anchor="middle" font-weight="bold">9</text></g>
+<g data-role="vertex" data-pos="12"><circle cx="65.01" cy="302.84" r="13" fill="#263544"/><text x="65.01" y="308.84" font-size="15" fill="white" text-anchor="middle" font-weight="bold">12</text></g>
+<g data-role="vertex" data-pos="14"><circle cx="65.01" cy="138.26" r="13" fill="#263544"/><text x="65.01" y="144.26" font-size="15" fill="white" text-anchor="middle" font-weight="bold">14</text></g>
+<g data-role="vertex" data-pos="21"><circle cx="221.54" cy="353.69" r="13" fill="#263544"/><text x="221.54" y="359.69" font-size="15" fill="white" text-anchor="middle" font-weight="bold">21</text></g>
+<text data-role="face-label" x="185.84" y="263.23" font-size="17" fill="#263544" text-anchor="middle" font-weight="400">ア</text>
+<text data-role="face-label" x="124.75" y="294.11" font-size="17" fill="#263544" text-anchor="middle" font-weight="400">イ</text>
+<text data-role="face-label" x="88.43" y="313.31" font-size="17" fill="#263544" text-anchor="middle" font-weight="400">ウ</text>
+<text data-role="face-label" x="216.03" y="199.07" font-size="17" fill="#263544" text-anchor="middle" font-weight="400">エ</text>
+<text data-role="face-label" x="270.26" y="277.16" font-size="17" fill="#263544" text-anchor="middle" font-weight="400">オ</text>
+<text data-role="face-label" x="238.01" y="321.54" font-size="17" fill="#263544" text-anchor="middle" font-weight="400">カ</text>
+<text data-role="face-label" x="154.94" y="154.68" font-size="17" fill="#263544" text-anchor="middle" font-weight="400">キ</text>
+<text data-role="face-label" x="234.03" y="114.8" font-size="17" fill="#263544" text-anchor="middle" font-weight="400">ク</text>
+<text data-role="face-label" x="88.43" y="139.68" font-size="15.5" fill="#263544" text-anchor="middle" font-weight="400">ケ</text>
+</g>
+</g></svg>

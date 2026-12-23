@@ -1,0 +1,6 @@
+/.local/
+/target/
+# temporary file the runner writes before renaming it to pass.json / sample.json
+*.tmp
+# records of partial runs (--sample, --degrees) are local trials, not published evidence
+/check-*/records/sample/

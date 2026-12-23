@@ -1,0 +1,13 @@
+[package]
+name = "check-10-1"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.97"
+publish = false
+description = "Computer check 10.1: compare the rule data with the 42 rule figures of Appendix B"
+
+[dependencies]
+quick-xml = "0.41"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"

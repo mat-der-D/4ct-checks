@@ -1,0 +1,11 @@
+# One workspace for the Rust programs of this repository: the converters that make the
+# inputs, a crate for each check, the code they share, and the runner. Each crate is in
+# its own directory; the build goes to ./target.
+[workspace]
+resolver = "3"
+members = ["converters", "shared", "check-7.1", "check-7.2", "check-10.1", "check-10.2", "check-11.1", "check-11.2", "run"]
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1

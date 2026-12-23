@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 403" role="img"><title>放電規則13</title><g data-role="decoration"><rect width="100%" height="100%" fill="white"/></g><g font-family="Noto Serif CJK JP, serif">
+<g data-role="panel" data-rule="13">
+<path data-role="designated-face" d="M0,40L380,40L380,401L0,401ZM134.97,90.44L59.23,185.43L86.26,303.87L195.72,356.58L305.17,303.87L332.21,185.43L256.46,90.44Z" fill="#eceff1" fill-rule="evenodd"/>
+<g data-role="decoration"><rect x="173.0" y="68.6" width="45.4" height="18.0" rx="3" fill="white" fill-opacity="0.85"/><rect x="114.31" y="57.04" width="15.9" height="18.0" rx="3" fill="white" fill-opacity="0.85"/><rect x="228.79" y="56.14" width="49.9" height="18.0" rx="3" fill="white" fill-opacity="0.85"/><rect x="336.97" y="152.03" width="15.9" height="18.0" rx="3" fill="white" fill-opacity="0.85"/><rect x="166.96" y="366.86" width="15.9" height="18.0" rx="3" fill="white" fill-opacity="0.85"/><rect x="296.56" y="320.58" width="49.9" height="18.0" rx="3" fill="white" fill-opacity="0.85"/><rect x="54.34" y="296.67" width="15.9" height="18.0" rx="3" fill="white" fill-opacity="0.85"/><rect x="27.13" y="170.5" width="15.9" height="18.0" rx="3" fill="white" fill-opacity="0.85"/></g>
+<text data-role="heading" x="2" y="18" font-size="19" fill="#263544" font-weight="bold">規則13</text>
+<text data-role="designated-face-caption" x="370" y="64" font-size="17" fill="#5f6b7a" text-anchor="end">指定面</text>
+<line data-role="edge" x1="134.97" y1="90.44" x2="256.46" y2="90.44" stroke="#263544" stroke-width="2.2" stroke-linecap="round"/>
+<line data-role="edge" x1="134.97" y1="90.44" x2="332.21" y2="185.43" stroke="#263544" stroke-width="2.2" stroke-linecap="round"/>
+<line data-role="edge" x1="134.97" y1="90.44" x2="195.72" y2="356.58" stroke="#263544" stroke-width="2.2" stroke-linecap="round"/>
+<line data-role="edge" x1="134.97" y1="90.44" x2="86.26" y2="303.87" stroke="#263544" stroke-width="2.2" stroke-linecap="round"/>
+<line data-role="edge" x1="134.97" y1="90.44" x2="59.23" y2="185.43" stroke="#263544" stroke-width="2.2" stroke-linecap="round"/>
+<line data-role="edge" x1="256.46" y1="90.44" x2="332.21" y2="185.43" stroke="#263544" stroke-width="2.2" stroke-linecap="round"/>
+<line data-role="edge" x1="332.21" y1="185.43" x2="195.72" y2="356.58" stroke="#263544" stroke-width="2.2" stroke-linecap="round"/>
+<line data-role="edge" x1="332.21" y1="185.43" x2="305.17" y2="303.87" stroke="#263544" stroke-width="2.2" stroke-linecap="round"/>
+<line data-role="edge" x1="195.72" y1="356.58" x2="305.17" y2="303.87" stroke="#263544" stroke-width="2.2" stroke-linecap="round"/>
+<line data-role="edge" x1="195.72" y1="356.58" x2="86.26" y2="303.87" stroke="#263544" stroke-width="2.2" stroke-linecap="round"/>
+<line data-role="edge" x1="86.26" y1="303.87" x2="59.23" y2="185.43" stroke="#263544" stroke-width="2.2" stroke-linecap="round"/>
+<g data-role="arrow"><line x1="150.97" y1="90.44" x2="228.46" y2="90.44" stroke="#176da4" stroke-width="3.2"/><polygon points="240.46,90.44 228.46,96.94 228.46,83.94" fill="#176da4"/></g>
+<text data-role="charge" x="195.7" y="83.0" font-size="17" fill="#176da4" text-anchor="middle">1/10</text>
+<text data-role="degree" x="122.26" y="71.44" font-size="17" fill="#d9822b" text-anchor="middle">7</text>
+<text data-role="degree" x="253.74" y="70.54" font-size="17" fill="#d9822b" text-anchor="middle">7以上</text>
+<text data-role="degree" x="344.92" y="166.43" font-size="17" fill="#d9822b" text-anchor="middle">6</text>
+<text data-role="degree" x="174.91" y="381.26" font-size="17" fill="#d9822b" text-anchor="middle">6</text>
+<text data-role="degree" x="321.51" y="334.98" font-size="17" fill="#d9822b" text-anchor="middle">6以上</text>
+<text data-role="degree" x="62.29" y="311.07" font-size="17" fill="#d9822b" text-anchor="middle">5</text>
+<text data-role="degree" x="35.08" y="184.9" font-size="17" fill="#d9822b" text-anchor="middle">5</text>
+<g data-role="vertex" data-pos="0"><circle cx="134.97" cy="90.44" r="13" fill="#263544"/><text x="134.97" y="96.44" font-size="17" fill="white" text-anchor="middle" font-weight="bold">0</text></g>
+<g data-role="vertex" data-pos="1"><circle cx="256.46" cy="90.44" r="13" fill="#263544"/><text x="256.46" y="96.44" font-size="17" fill="white" text-anchor="middle" font-weight="bold">1</text></g>
+<g data-role="vertex" data-pos="2"><circle cx="332.21" cy="185.43" r="13" fill="#263544"/><text x="332.21" y="191.43" font-size="17" fill="white" text-anchor="middle" font-weight="bold">2</text></g>
+<g data-role="vertex" data-pos="4"><circle cx="195.72" cy="356.58" r="13" fill="#263544"/><text x="195.72" y="362.58" font-size="17" fill="white" text-anchor="middle" font-weight="bold">4</text></g>
+<g data-role="vertex" data-pos="8"><circle cx="305.17" cy="303.87" r="13" fill="#263544"/><text x="305.17" y="309.87" font-size="17" fill="white" text-anchor="middle" font-weight="bold">8</text></g>
+<g data-role="vertex" data-pos="12"><circle cx="86.26" cy="303.87" r="13" fill="#263544"/><text x="86.26" y="309.87" font-size="15" fill="white" text-anchor="middle" font-weight="bold">12</text></g>
+<g data-role="vertex" data-pos="13"><circle cx="59.23" cy="185.43" r="13" fill="#263544"/><text x="59.23" y="191.43" font-size="15" fill="white" text-anchor="middle" font-weight="bold">13</text></g>
+<text data-role="face-label" x="262.22" y="141.55" font-size="17" fill="#263544" text-anchor="middle" font-weight="400">ア</text>
+<text data-role="face-label" x="220.97" y="216.77" font-size="17" fill="#263544" text-anchor="middle" font-weight="400">イ</text>
+<text data-role="face-label" x="138.98" y="256.25" font-size="17" fill="#263544" text-anchor="middle" font-weight="400">ウ</text>
+<text data-role="face-label" x="93.49" y="199.19" font-size="17" fill="#263544" text-anchor="middle" font-weight="400">エ</text>
+<text data-role="face-label" x="277.7" y="287.91" font-size="17" fill="#263544" text-anchor="middle" font-weight="400">オ</text>
+</g>
+</g></svg>

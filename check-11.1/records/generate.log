@@ -1,0 +1,8 @@
+d=5: 2 inflow, 8 outflow
+d=6: 10 inflow, 12 outflow
+d=7: 79 inflow, 62 outflow
+d=8: 65 inflow, 7 outflow
+d=9: 65 inflow, 0 outflow
+d=10: 65 inflow, 0 outflow
+d=11: 65 inflow, 0 outflow
+PASS generation: 1162 decisions, 418 eligible, 22 extra, 440 columns
