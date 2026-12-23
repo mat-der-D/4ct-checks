@@ -57,7 +57,7 @@ target/release/run 11.1
 target/release/run 11.2 --ancillary "$ANCILLARY_DIRECTORY"
 ```
 
-図11.17の木だけを作って照合するには、最後のコマンドに `--degrees 5` を付ける。`--degrees` を指定すると、5〜11をすべて列挙した場合も、ログと `sample.json`（`status: sample-pass`）は `records/sample/` に書き出される。木の保存先は全次数の場合と同じ `.local/` である。全次数の `pass.json` が更新されるのは、`--degrees` なしの実行が合格したときである。
+図11.17の木だけを作って照合するには、最後のコマンドに `--degrees 5` を付ける。`--degrees` を指定すると、5〜11をすべて列挙した場合も、ログと `sample.json`（`status: sample-pass`）は `.local/records/check-11.2/sample/` に書き出される。木の保存先は全次数の場合と同じ `.local/` である。全次数の `pass.json` が更新されるのは、`--degrees` なしの実行が合格したときである。
 
 公開時の全次数の実行（AMD Ryzen 7 5700X、Linux x86_64、Rust 1.97.0、16スレッド）には約37秒かかった。木のファイルは `.local/` に計約694 MB残る。作り直す場合は、置き換え中に最大約283 MBが追加で必要になる。出力先と容量の目安は書き込み前に標準エラー出力に表示される。
 

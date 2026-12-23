@@ -81,7 +81,7 @@
 
 ## 変換記録
 
-変換に成功すると、標準出力の全15行を [`records/prepare.log`](records/prepare.log) に書き出す。各行は処理名、ファイル名、SHA-256 の順に並ぶ。
+変換に成功すると、標準出力の全15行を `.local/records/converters/prepare.log` に書き出す。公開時の記録は [`records/prepare.log`](records/prepare.log) にある。各行は処理名、ファイル名、SHA-256 の順に並ぶ。
 
 | 公開時の記録 | SHA-256 の対象と照合先 |
 | --- | --- |

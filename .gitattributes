@@ -1,0 +1,3 @@
+# SHA-256 で照合するため、どの OS でも改行を変換せず LF のままチェックアウトする。
+* text=auto eol=lf
+*.gz binary

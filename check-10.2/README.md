@@ -62,7 +62,7 @@ target/release/run 10.2
 target/release/run 10.2 --sample
 ```
 
-この実行の記録は `records/sample/run.log` と `records/sample/sample.json`（`status: sample-pass`）に書き出される。全件の記録はそのまま残る。
+この実行の記録は `.local/records/check-10.2/sample/` の `run.log` と `sample.json`（`status: sample-pass`）に書き出される。全件の記録はそのまま残る。
 
 ## 実行記録の見方
 

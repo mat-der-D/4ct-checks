@@ -53,7 +53,7 @@ target/release/run 7.2
 target/release/run 7.2 --sample
 ```
 
-合格時には `check-7.2/records/sample/` に記録と `sample.json`（`status: "sample-pass"`）が書き出される。全件の記録はそのまま参照できる。
+合格時には `.local/records/check-7.2/sample/` に記録と `sample.json`（`status: "sample-pass"`）が書き出される。全件の記録はそのまま参照できる。
 
 ## 実行記録の見方
 

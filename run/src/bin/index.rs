@@ -12,19 +12,19 @@
 //! ソースファイルのハッシュは合格記録と一致する。合格記録でハッシュを
 //! 固定したログに記載のハッシュ（計算機検査10.1の図、計算機検査11.2の証明書、
 //! 選択ファイル、木）も合格記録と一致する。記録ディレクトリには合格記録と
-//! そこに記載された記録だけがある。一部だけを実行したときにできる `sample/` はコミットせず、
-//! 照合の対象外とする。各マニフェストには対象ファイルが過不足なく一度ずつ載り、
+//! そこに記載された記録だけがある。各マニフェストには対象ファイルが過不足なく一度ずつ載り、
 //! 固定ハッシュのファイル、準備の記録、合格記録は共通の入力についてすべて一致する。
 
 use std::collections::{BTreeMap, BTreeSet};
-use std::path::{Path, PathBuf};
+use std::path::Path;
 use std::process::ExitCode;
 
+use run::{Check, source_files};
 use serde_json::{Map, Value, json};
 use shared::evidence::{BODY, COLUMNS, COMPLETIONS, RULES, digest, pins};
 use shared::{Result, require};
 
-/// 本書（2026年12月25日発行の第1版）での各検査の位置。検査の枠、掲載節、本書での
+/// 本書（2026年12月23日発行の第1版）での各検査の位置。検査の枠、掲載節、本書での
 /// 手順の名称、検査について証明した結果、検査の合格を仮定とする結果、検査が
 /// 関わる第12章の目標を記す。
 struct Place {
@@ -126,28 +126,6 @@ fn digest_keys(receipt: &Value, field: &str, at: &dyn Fn(&str) -> String) -> Res
     Ok(map.keys().cloned().collect())
 }
 
-/// 検査ランナーが合格記録の `sources` に載せるものと同じファイル。
-fn source_files(check: &str) -> Result<BTreeSet<String>> {
-    fn walk(dir: &Path, extensions: &[&str], found: &mut Vec<PathBuf>) -> Result<()> {
-        for entry in std::fs::read_dir(dir).map_err(|e| format!("{}: {e}", dir.display()))? {
-            let path = entry.map_err(|e| e.to_string())?.path();
-            if path.is_dir() {
-                if path.file_name().is_some_and(|n| n != "target") {
-                    walk(&path, extensions, found)?;
-                }
-            } else if path.extension().and_then(|e| e.to_str()).is_some_and(|e| extensions.contains(&e)) {
-                found.push(path);
-            }
-        }
-        Ok(())
-    }
-    let mut found = vec![PathBuf::from("Cargo.toml"), PathBuf::from("Cargo.lock")];
-    walk(Path::new("run"), &["rs", "toml"], &mut found)?;
-    walk(Path::new("shared"), &["rs", "toml"], &mut found)?;
-    walk(Path::new(&format!("check-{check}")), &["rs", "toml", "lock"], &mut found)?;
-    Ok(found.iter().map(|p| p.to_string_lossy().into_owned()).collect())
-}
-
 /// 準備ログの `WORD NAME SHA` 行を、名前とSHA-256の組にする。
 fn prepared(log: &str, word: &str) -> Result<Vec<(String, String)>> {
     log.lines()
@@ -242,16 +220,10 @@ fn verify_evidence(receipts: &BTreeMap<&str, Value>) -> Result<()> {
         key_set("inputs", inputs)?;
         // 記録ディレクトリに置くのは合格記録と、そこに記載された記録だけ。
         let directory = format!("check-{check}/records");
-        // `sample/` は `--sample`、`--degrees` で一部だけを試したときのローカルの
-        // 記録であり、コミットしない（`.gitignore`）。ファイル一覧との照合から除く。
         let mut present = BTreeSet::new();
         for entry in std::fs::read_dir(&directory).map_err(|e| format!("{directory}: {e}"))? {
             let entry = entry.map_err(|e| e.to_string())?;
-            let name = entry.file_name().to_string_lossy().into_owned();
-            if name == "sample" && entry.path().is_dir() {
-                continue;
-            }
-            present.insert(name);
+            present.insert(entry.file_name().to_string_lossy().into_owned());
         }
         let mut listed = expand(expected.records);
         listed.insert("pass.json".into());
@@ -267,7 +239,7 @@ fn verify_evidence(receipts: &BTreeMap<&str, Value>) -> Result<()> {
         }
         // 検査ランナーが列挙するソースと一致し、ハッシュも記録どおりであることを確かめる。
         let sources = object(&receipt["sources"], &at("sources"))?;
-        let files = source_files(check)?;
+        let files = source_files(Check::from_name(check).expect("a check of the book"))?;
         let named: BTreeSet<String> = sources.keys().cloned().collect();
         require(named == files, || at("sources differ from the source files of the check"))?;
         for (path, sha) in &sources {
@@ -578,7 +550,7 @@ fn build() -> Result<Value> {
         "book": {
             "title": "四色定理",
             "subtitle": "高校数学から証明を最後まで理解する",
-            "edition": "2026年12月25日 第1版",
+            "edition": "2026年12月23日 第1版",
         },
         "external_source": {
             "paper": "arXiv:0905.0043v3",

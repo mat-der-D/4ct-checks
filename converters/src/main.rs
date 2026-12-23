@@ -6,9 +6,10 @@
 //! - `l42_rules_ch10.json` は中間データから作る第10章の規則データ
 //!   （[`derive`](mod@derive)）。
 //!
-//! 成功時は出力を `converters/records/prepare.log` にも書き込む。
+//! 成功時は出力を `.local/records/converters/prepare.log` にも書き込む。`--publish` を付けると、
+//! 代わりにリポジトリに収録した `converters/records/prepare.log` を置き換える。
 //!
-//! リポジトリのルートで `prepare ANCILLARY_DIRECTORY` を実行して使う。
+//! リポジトリのルートで `prepare ANCILLARY_DIRECTORY [--publish]` を実行して使う。
 
 mod body;
 mod derive;
@@ -58,8 +59,10 @@ const ANCILLARY: [&str; 9] =
 
 fn run() -> Result<()> {
     let args: Vec<String> = std::env::args().skip(1).collect();
-    let [ancillary] = &args[..] else {
-        return Err("usage: prepare ANCILLARY_DIRECTORY".into());
+    let (ancillary, publish) = match &args[..] {
+        [ancillary] => (ancillary, false),
+        [ancillary, flag] if flag == "--publish" => (ancillary, true),
+        _ => return Err("usage: prepare ANCILLARY_DIRECTORY [--publish]".into()),
     };
     let ancillary = Path::new(ancillary);
     let log = std::cell::RefCell::new(String::new());
@@ -117,9 +120,10 @@ fn run() -> Result<()> {
         let (from, to) = (scratch.0.join(name), Path::new(WORK).join(name));
         std::fs::rename(&from, &to).map_err(|e| format!("{}: {e}", to.display()))?;
     }
-    let record = Path::new("converters/records/prepare.log");
-    std::fs::create_dir_all("converters/records").map_err(|e| format!("converters/records: {e}"))?;
-    std::fs::write(record, log.take()).map_err(|e| format!("{}: {e}", record.display()))?;
+    let records = if publish { "converters/records".into() } else { format!("{WORK}/records/converters") };
+    std::fs::create_dir_all(&records).map_err(|e| format!("{records}: {e}"))?;
+    let record = Path::new(&records).join("prepare.log");
+    std::fs::write(&record, log.take()).map_err(|e| format!("{}: {e}", record.display()))?;
     Ok(())
 }
 
